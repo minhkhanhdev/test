@@ -1,0 +1,262 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.244
+Làm sao máy tính hiểu được một bản tin tiếng Anh
+
+00:00:02.244 --> 00:00:04.300
+là tin dữ hay tin lành? Ta cho chín mươi bốn
+
+00:00:04.300 --> 00:00:06.637
+nghìn chín trăm sáu mươi sáu văn bản sạch đi xuyên
+
+00:00:06.637 --> 00:00:09.348
+qua lăng kính mô hình ngôn ngữ tài chính ProsusAI FinBERT.
+
+00:00:09.568 --> 00:00:11.135
+Chạy ở độ chính xác bán phần F P
+
+00:00:11.135 --> 00:00:13.291
+mười sáu trên GPU Google Colab NVIDIA L bốn,
+
+00:00:13.291 --> 00:00:15.201
+toàn bộ kho tin được chấm điểm xong gọn
+
+00:00:15.201 --> 00:00:17.307
+gàng chỉ trong một trăm phẩy mười một giây.
+
+00:00:17.527 --> 00:00:19.624
+Nhìn vào bốn cột kết quả trên tập huấn luyện,
+
+00:00:19.624 --> 00:00:21.768
+FinBERT phân tách cực kỳ có lý về mặt kinh tế:
+
+00:00:21.768 --> 00:00:23.399
+tin Sự kiện lớn nghiêng âm sâu nhất
+
+00:00:23.399 --> 00:00:24.797
+âm không phẩy hai bảy năm một,
+
+00:00:24.797 --> 00:00:26.988
+tin Kinh tế Mỹ âm không phẩy không chín ba một.
+
+00:00:27.208 --> 00:00:28.968
+Trong khi đó báo chí ngành như Coindesk
+
+00:00:28.968 --> 00:00:30.819
+hay Cointelegraph cân bằng sát mốc không,
+
+00:00:30.819 --> 00:00:32.399
+còn tin Quỹ ETF thì tích cực rõ rệt
+
+00:00:32.399 --> 00:00:34.205
+ở mức cộng không phẩy một bảy bảy không!
+
+00:00:34.855 --> 00:00:36.906
+Mỗi đồng coin ở mỗi ngày được đóng gói thành một
+
+00:00:36.906 --> 00:00:38.957
+khối dữ liệu đúng mười hai đặc trưng chia cực kỳ
+
+00:00:38.957 --> 00:00:40.710
+cân đối theo tỷ lệ bốn cộng bốn cộng bốn.
+
+00:00:40.930 --> 00:00:43.030
+Bốn đặc trưng đầu là giá và khối lượng OHLCV;
+
+00:00:43.030 --> 00:00:44.664
+bốn đặc trưng giữa là cảm xúc vi mô
+
+00:00:44.664 --> 00:00:46.485
+của riêng đồng tiền đó kèm chiếc cờ nhị
+
+00:00:46.485 --> 00:00:48.072
+phân báo hôm nay có tin hay không;
+
+00:00:48.072 --> 00:00:49.379
+và bốn đặc trưng cuối là cảm
+
+00:00:49.379 --> 00:00:50.593
+xúc vĩ mô toàn thị trường.
+
+00:00:50.813 --> 00:00:52.647
+Thay vì ném cả mười hai con số vào
+
+00:00:52.647 --> 00:00:54.535
+một cái nồi chung dễ khiến sóng giá
+
+00:00:54.535 --> 00:00:56.154
+ồn ào đè bẹp tín hiệu tin tức,
+
+00:00:56.154 --> 00:00:57.772
+Khối một của DSGL tách làm hai
+
+00:00:57.772 --> 00:00:59.768
+nhánh chiếu phi tuyến GELU song song.
+
+00:00:59.988 --> 00:01:01.257
+Nhánh trên chiếu bốn biến giá,
+
+00:01:01.257 --> 00:01:02.780
+nhánh dưới chiếu tám biến cảm xúc về
+
+00:01:02.780 --> 00:01:04.261
+cùng không gian hai mươi bốn chiều,
+
+00:01:04.261 --> 00:01:05.996
+cộng thêm véc-tơ định danh riêng của từng
+
+00:01:05.996 --> 00:01:07.477
+đồng coin rồi chuẩn hóa Layer Norm.
+
+00:01:08.127 --> 00:01:09.933
+Bây giờ hãy theo dõi viên dữ liệu chạy
+
+00:01:09.933 --> 00:01:11.501
+trọn năm khối trong cỗ máy DSGL —
+
+00:01:11.501 --> 00:01:13.069
+ở cấu hình tối ưu đồng dung lượng
+
+00:01:13.069 --> 00:01:14.400
+hai mươi bốn và ba mươi hai,
+
+00:01:14.400 --> 00:01:15.778
+cả mạng chỉ có đúng tám nghìn
+
+00:01:15.778 --> 00:01:17.204
+năm trăm bảy mươi mốt tham số,
+
+00:01:17.204 --> 00:01:18.725
+gọn hơn gần ba lần bản mặc định!
+
+00:01:18.945 --> 00:01:19.998
+Rời Khối một Encoder,
+
+00:01:19.998 --> 00:01:21.151
+dữ liệu lập tức rẽ đôi:
+
+00:01:21.151 --> 00:01:23.207
+nhánh trên đi vào Khối hai để tự vẽ ra ma
+
+00:01:23.207 --> 00:01:25.363
+trận đồ thị động thưa A t ngay tại ngày hôm
+
+00:01:25.363 --> 00:01:27.168
+đó bằng cơ chế tự chú ý Q K trộn năm
+
+00:01:27.168 --> 00:01:29.575
+mươi phần trăm với tương quan lịch sử tập Train.
+
+00:01:29.795 --> 00:01:31.206
+Nhánh dưới đi vào Khối ba a tích
+
+00:01:31.206 --> 00:01:32.792
+chập không gian thặng dư để các đồng
+
+00:01:32.792 --> 00:01:34.291
+coin truyền tin qua lại cho nhau —
+
+00:01:34.291 --> 00:01:35.526
+kèm một sợi dây cộng tắt bảo
+
+00:01:35.526 --> 00:01:36.804
+hiểm để lúc thị trường yên ả,
+
+00:01:36.804 --> 00:01:38.259
+thông tin gốc không bị làm nhiễu.
+
+00:01:38.479 --> 00:01:38.984
+Cuối cùng,
+
+00:01:38.984 --> 00:01:40.297
+Khối ba b Temporal GRU gom
+
+00:01:40.297 --> 00:01:41.812
+động lượng suốt mười bốn ngày,
+
+00:01:41.812 --> 00:01:43.580
+rồi Khối bốn MLP hai tầng xuất đồng
+
+00:01:43.580 --> 00:01:45.045
+thời dự báo lợi suất cho một,
+
+00:01:45.045 --> 00:01:46.864
+ba và bảy ngày bằng hàm mất mát liên
+
+00:01:46.864 --> 00:01:48.834
+hợp bảy mươi phần trăm MSE cộng ba mươi
+
+00:01:48.834 --> 00:01:50.803
+phần trăm Huber chống cú sập ngoại lai!
+
+00:01:51.453 --> 00:01:52.549
+Đây là bí quyết toán học
+
+00:01:52.549 --> 00:01:53.782
+rất ăn điểm trước Hội đồng:
+
+00:01:53.782 --> 00:01:54.924
+tại sao khi lọc cạnh trên
+
+00:01:54.924 --> 00:01:56.156
+đồ thị động mười đồng tiền,
+
+00:01:56.156 --> 00:01:57.526
+ta bắt buộc phải giữ ít nhất k
+
+00:01:57.526 --> 00:01:59.033
+lớn hơn hoặc bằng hai láng giềng?
+
+00:01:59.253 --> 00:02:01.480
+Hãy nhìn đường ống bên trái khi đặt k bằng một:
+
+00:02:01.480 --> 00:02:03.565
+mỗi hàng chỉ giữ lại đúng một cạnh lớn nhất,
+
+00:02:03.565 --> 00:02:05.082
+rồi bước chuẩn hóa hàng đem chia
+
+00:02:05.082 --> 00:02:06.171
+chính nó cho chính nó —
+
+00:02:06.171 --> 00:02:07.356
+kết quả luôn bị khóa cứng
+
+00:02:07.356 --> 00:02:08.730
+thành hằng số một phẩy không!
+
+00:02:08.950 --> 00:02:10.929
+Mà đạo hàm của một hằng số thì luôn bằng
+
+00:02:10.929 --> 00:02:13.154
+không! Dòng hạt đạo hàm chạy ngược từ hàm mất
+
+00:02:13.154 --> 00:02:14.589
+mát về ma trận chú ý W Q đụng
+
+00:02:14.589 --> 00:02:16.468
+thẳng ổ khóa đỏ và tắt ngấm hoàn toàn,
+
+00:02:16.468 --> 00:02:18.100
+mô hình không thể học nổi đồ thị.
+
+00:02:18.320 --> 00:02:19.794
+Ngược lại nhìn sang ba ống xanh
+
+00:02:19.794 --> 00:02:20.888
+bên phải với k bằng ba:
+
+00:02:20.888 --> 00:02:22.599
+ba láng giềng lớn nhất chia sẻ tỷ lệ
+
+00:02:22.599 --> 00:02:24.216
+với nhau nên van đạo hàm mở toang,
+
+00:02:24.216 --> 00:02:25.927
+dòng Autograd chảy ngược thông suốt,
+
+00:02:25.927 --> 00:02:28.209
+vừa cắt bỏ bảy mươi phần trăm cạnh nhiễu yếu vừa
+
+00:02:28.209 --> 00:02:30.064
+học ra cấu trúc kinh tế cực kỳ sắc nét!

@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.988
+Một mô hình học sâu có thông minh tới mấy mà
+
+00:00:01.988 --> 00:00:04.021
+cho ăn dữ liệu rác thì kết quả cũng vô nghĩa.
+
+00:00:04.021 --> 00:00:06.099
+Hãy bước vào phễu làm sạch bốn tầng của đồ án.
+
+00:00:06.319 --> 00:00:07.800
+Đầu vào là bốn tệp dữ liệu gốc bất
+
+00:00:07.800 --> 00:00:09.586
+biến gồm mười tám nghìn hai trăm bảy mươi
+
+00:00:09.586 --> 00:00:11.416
+dòng giá của mười đồng coin trong năm năm,
+
+00:00:11.416 --> 00:00:13.506
+và một trăm bốn mươi sáu nghìn tám trăm sáu mươi
+
+00:00:13.506 --> 00:00:15.467
+tám bản ghi tin tức trên mười tám trang tính.
+
+00:00:15.687 --> 00:00:16.763
+Qua ba bộ lọc tất định,
+
+00:00:16.763 --> 00:00:18.214
+ta loại năm dòng lỗi thời gian,
+
+00:00:18.214 --> 00:00:20.601
+khử tám nghìn chín trăm bốn mươi bốn tin trùng lặp,
+
+00:00:20.601 --> 00:00:22.426
+và đá văng chính xác ba nghìn chín trăm
+
+00:00:22.426 --> 00:00:24.064
+lẻ hai tin đồng âm như khúc côn cầu
+
+00:00:24.064 --> 00:00:25.609
+ở AVAX hay tin hành chính ở DOGE.
+
+00:00:25.829 --> 00:00:26.285
+Cuối phễu,
+
+00:00:26.285 --> 00:00:28.064
+trong vùng đồng bộ ba trăm mười ba ngày
+
+00:00:28.064 --> 00:00:29.661
+ta giữ lại đúng một trăm ba mươi ba
+
+00:00:29.661 --> 00:00:31.440
+nghìn ba trăm sáu mươi ba bản ghi sạch,
+
+00:00:31.440 --> 00:00:33.629
+gom thành chín mươi bốn nghìn chín trăm sáu mươi
+
+00:00:33.629 --> 00:00:35.636
+sáu câu văn bản độc nhất để đưa vào FinBERT.
+
+00:00:36.286 --> 00:00:38.327
+Cạm bẫy tinh vi nhất trong bài toán tài chính
+
+00:00:38.327 --> 00:00:39.914
+là rò rỉ múi giờ. Rất nhiều bài báo
+
+00:00:39.914 --> 00:00:41.773
+nguồn ghi theo giờ Việt Nam UTC cộng bảy,
+
+00:00:41.773 --> 00:00:43.270
+nếu ghép thô vào nến giá thế giới
+
+00:00:43.270 --> 00:00:44.767
+sẽ bị lọt thông tin của ngày mai.
+
+00:00:44.987 --> 00:00:46.811
+Vì vậy đồng hồ chuẩn hóa kéo toàn bộ dấu
+
+00:00:46.811 --> 00:00:48.728
+thời gian về đúng mốc đóng nến hai mươi ba
+
+00:00:48.728 --> 00:00:50.826
+giờ năm mươi chín phút năm mươi chín giây UTC.
+
+00:00:51.046 --> 00:00:53.083
+Tiếp theo là một câu hỏi Hội đồng rất hay hỏi:
+
+00:00:53.083 --> 00:00:53.924
+giá có tận năm năm,
+
+00:00:53.924 --> 00:00:55.828
+sao em chỉ dùng ba trăm mười ba ngày từ hai
+
+00:00:55.828 --> 00:00:58.130
+mươi sáu tháng chín năm hai nghìn không trăm hai lăm
+
+00:00:58.130 --> 00:01:00.388
+đến bốn tháng tám năm hai nghìn không trăm hai sáu?
+
+00:01:00.608 --> 00:01:01.904
+Câu trả lời cực kỳ đanh thép:
+
+00:01:01.904 --> 00:01:03.603
+vì các luồng tin chỉ phủ đồng bộ trong
+
+00:01:03.603 --> 00:01:05.212
+ba trăm mười ba ngày đó! Nếu gán cảm
+
+00:01:05.212 --> 00:01:06.866
+xúc giả bằng không cho bốn năm trước,
+
+00:01:06.866 --> 00:01:08.833
+mô hình sẽ học nhầm hàng nghìn ngày vô nghĩa
+
+00:01:08.833 --> 00:01:10.442
+và bóp méo hoàn toàn đồ thị cảm xúc.
+
+00:01:11.092 --> 00:01:12.374
+Thay vì nhìn rời rạc từng ngày,
+
+00:01:12.374 --> 00:01:14.111
+mô hình dùng một khung kính trượt dài đúng
+
+00:01:14.111 --> 00:01:15.724
+mười bốn ngày liên tiếp để đọc trọn hai
+
+00:01:15.724 --> 00:01:17.089
+tuần đà giá và dòng chảy tin tức.
+
+00:01:17.309 --> 00:01:18.895
+Từ mỗi vị trí dừng của khung kính,
+
+00:01:18.895 --> 00:01:20.248
+mô hình phải dự báo đồng thời
+
+00:01:20.248 --> 00:01:21.927
+ba kỳ hạn trong tương lai: một ngày,
+
+00:01:21.927 --> 00:01:23.047
+ba ngày và bảy ngày tới.
+
+00:01:23.267 --> 00:01:25.297
+Ta cắt chuỗi theo đúng trục thời gian không vùng
+
+00:01:25.297 --> 00:01:27.201
+chết thành hai trăm lẻ năm cửa sổ huấn luyện,
+
+00:01:27.201 --> 00:01:28.936
+bốn mươi bảy cửa sổ kiểm định Validation,
+
+00:01:28.936 --> 00:01:29.867
+và bốn mươi tám cửa sổ
+
+00:01:29.867 --> 00:01:30.840
+kiểm thử Test độc lập —
+
+00:01:30.840 --> 00:01:32.701
+tương ứng đúng một nghìn không trăm tám mươi
+
+00:01:32.701 --> 00:01:34.394
+tám điểm hợp lệ trên tám đồng biến động.
+
+00:01:34.614 --> 00:01:36.320
+Đặc biệt nhờ mặt nạ nhãn L không hai,
+
+00:01:36.320 --> 00:01:37.703
+các nhãn ba ngày và bảy ngày ở
+
+00:01:37.703 --> 00:01:39.454
+sát ranh giới tập tuyệt đối không được
+
+00:01:39.454 --> 00:01:40.837
+vươn sang lấy giá của tập sau!
+
+00:01:41.487 --> 00:01:43.185
+Để không chỉ hứa miệng trước Hội đồng
+
+00:01:43.185 --> 00:01:44.470
+rằng em không rò rỉ dữ liệu,
+
+00:01:44.470 --> 00:01:45.892
+đồ án xây dựng hẳn một pháo đài
+
+00:01:45.892 --> 00:01:47.360
+gồm bảy tấm khiên chống rò rỉ từ
+
+00:01:47.360 --> 00:01:48.644
+L không một đến L không bảy.
+
+00:01:48.864 --> 00:01:50.578
+Toàn bộ bộ chuẩn hóa đặc trưng giá và ma
+
+00:01:50.578 --> 00:01:52.592
+trận tương quan tiên nghiệm A corr đều chỉ được
+
+00:01:52.592 --> 00:01:54.348
+khớp duy nhất trên tập huấn luyện Train —
+
+00:01:54.348 --> 00:01:56.833
+tuyệt đối không chạm một byte nào của Validation hay Test.
+
+00:01:57.053 --> 00:01:58.874
+Ngay cả bước thăm dò phân phối biến động,
+
+00:01:58.874 --> 00:02:00.961
+chọn ngưỡng rủi ro bốn tầng D không hai hay soi
+
+00:02:00.961 --> 00:02:03.182
+nghịch lý ngày thiếu tin cũng bị tấm khiên L không
+
+00:02:03.182 --> 00:02:05.402
+bảy khóa chặt trong hai trăm mười chín ngày Train.
+
+00:02:05.622 --> 00:02:07.509
+Và toàn bộ bảy luật này được mã hóa thành
+
+00:02:07.509 --> 00:02:09.627
+ba mươi sáu bài kiểm thử tự động trong pytest,
+
+00:02:09.627 --> 00:02:11.514
+chạy qua xanh rì ba mươi sáu trên ba mươi
+
+00:02:11.514 --> 00:02:13.401
+sáu bài trước khi xuất kết quả cuối cùng!

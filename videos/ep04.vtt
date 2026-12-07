@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.389
+Để so sánh công bằng tuyệt đối,
+
+00:00:01.389 --> 00:00:03.316
+toàn bộ mười cấu hình từ chuẩn thống kê đến
+
+00:00:03.316 --> 00:00:05.288
+mạng học sâu đều được khớp dung lượng ẩn hai
+
+00:00:05.288 --> 00:00:06.901
+mươi bốn và ba mươi hai rồi chạy lặp
+
+00:00:06.901 --> 00:00:08.604
+qua ba hạt giống độc lập bốn mươi hai,
+
+00:00:08.604 --> 00:00:09.635
+một trăm hai mươi ba và
+
+00:00:09.635 --> 00:00:10.934
+hai nghìn không trăm hai sáu.
+
+00:00:11.154 --> 00:00:13.324
+Trên bốn mươi bảy cửa sổ tập Validation,
+
+00:00:13.324 --> 00:00:15.168
+ta khảo sát lưới tám cấu hình DSGL
+
+00:00:15.168 --> 00:00:16.579
+từ G một đến G tám và phát
+
+00:00:16.579 --> 00:00:18.369
+hiện ba quy luật rõ như ban ngày.
+
+00:00:18.589 --> 00:00:19.020
+Thứ nhất,
+
+00:00:19.020 --> 00:00:20.794
+cứ khóa cứng đồ thị tĩnh ở cấu hình G
+
+00:00:20.794 --> 00:00:22.760
+sáu với lambda bằng một là sai số vọt lên
+
+00:00:22.760 --> 00:00:24.774
+xấu nhất lưới sáu phẩy bảy bảy phần trăm —
+
+00:00:24.774 --> 00:00:27.027
+chứng minh đồ thị động thật sự có ích. Thứ hai,
+
+00:00:27.027 --> 00:00:29.328
+cửa sổ mười bốn ngày luôn thắng cửa sổ bảy ngày.
+
+00:00:29.548 --> 00:00:31.831
+Và ngôi vô địch học sâu trên Validation gọi
+
+00:00:31.831 --> 00:00:33.636
+tên cấu hình G bảy gọn nhẹ với sai
+
+00:00:33.636 --> 00:00:35.442
+số chỉ sáu phẩy bốn hai phần trăm,
+
+00:00:35.442 --> 00:00:36.663
+đánh bại cả M năm M T G
+
+00:00:36.663 --> 00:00:38.415
+N N sáu phẩy bảy không phần trăm,
+
+00:00:38.415 --> 00:00:40.061
+nên ta khóa cứng G bảy làm DSGL
+
+00:00:40.061 --> 00:00:41.707
+Best trước khi mở tập kiểm thử!
+
+00:00:42.357 --> 00:00:44.360
+Khi mở phong bì tập Test một lần duy nhất,
+
+00:00:44.360 --> 00:00:45.838
+bức tranh hiện ra cực kỳ thú vị
+
+00:00:45.838 --> 00:00:47.507
+và đòi hỏi sự trung thực tuyệt đối.
+
+00:00:47.727 --> 00:00:48.271
+Ở góc trái,
+
+00:00:48.271 --> 00:00:50.299
+mô hình bước ngẫu nhiên M không a luôn dự
+
+00:00:50.299 --> 00:00:52.426
+đoán ngày mai đứng im bằng không đạt sai số
+
+00:00:52.426 --> 00:00:54.603
+RMSE thấp nhất bốn phẩy bốn chín phần trăm —
+
+00:00:54.603 --> 00:00:56.235
+nhưng đổi lại chỉ số cảnh báo sập
+
+00:00:56.235 --> 00:00:58.016
+Risk F một bằng đúng không phần trăm
+
+00:00:58.016 --> 00:00:59.401
+vì nó chẳng bao giờ báo bão!
+
+00:00:59.621 --> 00:01:00.591
+Trong nhóm học sâu,
+
+00:01:00.591 --> 00:01:02.379
+đồ thị thích ứng tĩnh M năm M T G N
+
+00:01:02.379 --> 00:01:04.423
+N xuất sắc giữ vị trí số một về độ chính
+
+00:01:04.423 --> 00:01:06.721
+xác xu hướng năm mươi mốt phẩy không bốn phần
+
+00:01:06.721 --> 00:01:08.969
+trăm và sai số năm phẩy không bảy phần trăm.
+
+00:01:09.189 --> 00:01:11.600
+Còn DSGL Best đứng thứ nhì toàn thang về độ chính
+
+00:01:11.600 --> 00:01:13.814
+xác xu hướng năm mươi phẩy năm lăm phần trăm,
+
+00:01:13.814 --> 00:01:15.093
+thắng toàn bộ M một, M ba,
+
+00:01:15.093 --> 00:01:16.470
+M bốn ở kỳ hạn ngắn một ngày
+
+00:01:16.470 --> 00:01:17.996
+với hai phẩy sáu bốn phần trăm,
+
+00:01:17.996 --> 00:01:19.963
+và tỏa sáng mạnh nhất ở Dogecoin với sai
+
+00:01:19.963 --> 00:01:21.538
+số ba phẩy bảy chín phần trăm và
+
+00:01:21.538 --> 00:01:23.457
+đoán đúng hướng gần sáu mươi phần trăm!
+
+00:01:24.107 --> 00:01:26.912
+Tại sao DSGL vô địch học sâu trên Validation nhưng sang
+
+00:01:26.912 --> 00:01:28.902
+tập Test lại để M không a và M năm vượt
+
+00:01:28.902 --> 00:01:30.993
+lên ở kỳ hạn bảy ngày? Hãy bay qua ba hòn
+
+00:01:30.993 --> 00:01:33.646
+đảo địa hình của thí nghiệm ba Fold trượt thời gian.
+
+00:01:33.866 --> 00:01:35.322
+Ở hòn đảo giữa là Fold hai —
+
+00:01:35.322 --> 00:01:37.611
+giai đoạn thị trường giảm sâu đầy sóng gió —
+
+00:01:37.611 --> 00:01:39.379
+DSGL Best bứt tốc lên ngôi với sai
+
+00:01:39.379 --> 00:01:40.940
+số sáu phẩy bảy hai phần trăm,
+
+00:01:40.940 --> 00:01:43.280
+đánh bại thẳng tay cả bước ngẫu nhiên M không
+
+00:01:43.280 --> 00:01:45.361
+a sáu phẩy chín mốt phần trăm lẫn M một,
+
+00:01:45.361 --> 00:01:46.141
+M hai và M bốn!
+
+00:01:46.361 --> 00:01:48.133
+Nhưng sang hòn đảo bên phải là tập Test,
+
+00:01:48.133 --> 00:01:49.462
+thị trường đột ngột rơi vào sa
+
+00:01:49.462 --> 00:01:50.659
+mạc đi ngang sát mốc không,
+
+00:01:50.659 --> 00:01:52.298
+độ biến động sụt tới ba mươi tám phẩy
+
+00:01:52.298 --> 00:01:53.893
+bốn phần trăm so với tập huấn luyện.
+
+00:01:54.113 --> 00:01:56.712
+Theo đúng định lý kinh điển Meese Rogoff trong tài chính,
+
+00:01:56.712 --> 00:01:58.307
+khi thị trường đi ngang ít tin sốc,
+
+00:01:58.307 --> 00:01:59.766
+dự đoán đứng im quanh không luôn
+
+00:01:59.766 --> 00:02:00.997
+có lợi thế điểm số dài hạn,
+
+00:02:00.997 --> 00:02:02.411
+còn mô hình đồ thị cảm xúc phát
+
+00:02:02.411 --> 00:02:03.915
+huy uy lực khi có biến động mạnh!
+
+00:02:04.565 --> 00:02:06.040
+Để tự kiểm tra thật gắt xem cấu
+
+00:02:06.040 --> 00:02:07.373
+trúc đồ thị động đến từ đâu,
+
+00:02:07.373 --> 00:02:08.943
+đồ án chạy thêm thí nghiệm cắt bỏ
+
+00:02:08.943 --> 00:02:10.323
+từng kênh đầu vào của Q và K.
+
+00:02:10.543 --> 00:02:12.454
+Nhìn hai cụm cột đối xứng trên màn hình:
+
+00:02:12.454 --> 00:02:14.604
+trên pha biến động ở tập Validation bên trái,
+
+00:02:14.604 --> 00:02:15.702
+bản đầy đủ kết hợp giá,
+
+00:02:15.702 --> 00:02:16.849
+cảm xúc và nhúng nút đạt
+
+00:02:16.849 --> 00:02:18.139
+sáu phẩy bốn hai phần trăm,
+
+00:02:18.139 --> 00:02:19.572
+thắng rõ bản chỉ giữ nhúng nút
+
+00:02:19.572 --> 00:02:21.101
+tĩnh sáu phẩy năm mốt phần trăm.
+
+00:02:21.321 --> 00:02:22.497
+Còn sang pha đi ngang phẳng
+
+00:02:22.497 --> 00:02:23.586
+lặng ở tập Test bên phải,
+
+00:02:23.586 --> 00:02:24.892
+bản chỉ giữ nhúng nút tĩnh lại
+
+00:02:24.892 --> 00:02:26.243
+đạt năm phẩy bốn bảy phần trăm,
+
+00:02:26.243 --> 00:02:27.288
+nhỉnh nhẹ hơn bản đầy đủ
+
+00:02:27.288 --> 00:02:28.464
+năm phẩy năm một phần trăm.
+
+00:02:28.684 --> 00:02:30.675
+Chính sự thẳng thắn báo cáo cả hai mặt này
+
+00:02:30.675 --> 00:02:32.619
+giúp bạn chốt hạ cực chắc trước Hội đồng:
+
+00:02:32.619 --> 00:02:33.519
+độ nhạy cảm xúc Q K
+
+00:02:33.519 --> 00:02:34.847
+giúp ích trên pha biến động,
+
+00:02:34.847 --> 00:02:36.695
+còn khi thị trường lặng sóng nó dễ cộng
+
+00:02:36.695 --> 00:02:38.260
+thêm phương sai nhỏ ở kỳ hạn dài.

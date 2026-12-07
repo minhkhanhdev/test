@@ -1,0 +1,280 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.214
+Thắng vài phần trăm sai số liệu có phải do ăn
+
+00:00:02.214 --> 00:00:04.428
+may? Ta đặt hai mươi tám cặp so sánh đối xứng
+
+00:00:04.428 --> 00:00:06.986
+lên cán cân kiểm định H L N Diebold-Mariano với phân
+
+00:00:06.986 --> 00:00:09.594
+phối Student t chính xác và phương sai HAC chuẩn trên
+
+00:00:09.594 --> 00:00:11.709
+toàn bộ hai mươi tám trên hai mươi tám cặp.
+
+00:00:11.929 --> 00:00:13.197
+Tại kỳ hạn ngắn một ngày,
+
+00:00:13.197 --> 00:00:15.022
+cán cân nghiêng rõ về phía DSGL Best
+
+00:00:15.022 --> 00:00:16.846
+trước đối thủ M một khớp dung lượng:
+
+00:00:16.846 --> 00:00:18.671
+giảm tám phẩy sáu sáu phần trăm MSE,
+
+00:00:18.671 --> 00:00:20.648
+thống kê DM dương hai phẩy không bốn và
+
+00:00:20.648 --> 00:00:22.524
+p bằng không phẩy không bốn sáu chín,
+
+00:00:22.524 --> 00:00:24.450
+vượt qua cả hiệu chỉnh trong họ bench!
+
+00:00:24.670 --> 00:00:25.129
+Tuy nhiên,
+
+00:00:25.129 --> 00:00:26.735
+nhìn sang kính lúp màu đỏ bên phải:
+
+00:00:26.735 --> 00:00:29.029
+khi áp hiệu chỉnh đa kiểm định Holm Bonferroni cực
+
+00:00:29.029 --> 00:00:30.910
+gắt cho gộp cả hai mươi tám cặp cùng lúc,
+
+00:00:30.910 --> 00:00:31.965
+p Holm toàn họ tăng lên
+
+00:00:31.965 --> 00:00:33.158
+không phẩy bảy bảy ba mốt.
+
+00:00:33.378 --> 00:00:35.178
+Và trước M ba ở một ngày và ba ngày,
+
+00:00:35.178 --> 00:00:37.079
+DSGL đều giảm MSE dương từ hai phẩy ba
+
+00:00:37.079 --> 00:00:39.179
+đến bảy phẩy năm phần trăm nhưng chưa chạm
+
+00:00:39.179 --> 00:00:40.979
+ngưỡng p dưới không phẩy không năm —
+
+00:00:40.979 --> 00:00:42.279
+bạn nắm chắc ranh giới này
+
+00:00:42.279 --> 00:00:43.480
+thì không ai bắt bẻ nổi!
+
+00:00:44.130 --> 00:00:45.546
+Thay vì chỉ nhìn một con số tổng,
+
+00:00:45.546 --> 00:00:47.305
+quyết định D không hai chia biến động giá
+
+00:00:47.305 --> 00:00:48.893
+thành chiếc cầu thang bốn bậc từ Tầng
+
+00:00:48.893 --> 00:00:50.352
+không ổn định đến Tầng ba sập sâu.
+
+00:00:50.572 --> 00:00:52.345
+Một con số giải thích rất nhiều điều:
+
+00:00:52.345 --> 00:00:54.167
+tới bảy mươi bảy phần trăm số ngày của
+
+00:00:54.167 --> 00:00:56.132
+tập Test rơi vào bậc thấp nhất Tầng không
+
+00:00:56.132 --> 00:00:57.953
+yên ả! Còn trên bậc giảm vừa Tầng hai,
+
+00:00:57.953 --> 00:00:59.918
+DSGL Best đạt năm phẩy bốn mốt phần trăm,
+
+00:00:59.918 --> 00:01:01.500
+đánh bại cả M ba năm phẩy tám bảy
+
+00:01:01.500 --> 00:01:03.321
+và M một sáu phẩy bốn không phần trăm.
+
+00:01:03.541 --> 00:01:05.196
+Và đây là câu hỏi bẫy kinh điển:
+
+00:01:05.196 --> 00:01:07.626
+vì sao độ chính xác cảnh báo Risk Precision chỉ
+
+00:01:07.626 --> 00:01:09.590
+đạt hai mươi hai phẩy ba bảy phần trăm
+
+00:01:09.590 --> 00:01:11.710
+và AUROC bằng không phẩy bốn sáu bảy bảy?
+
+00:01:11.930 --> 00:01:12.553
+Rất đơn giản:
+
+00:01:12.553 --> 00:01:14.759
+vì DSGL được huấn luyện làm mô hình hồi quy dự
+
+00:01:14.759 --> 00:01:16.917
+báo lợi suất trên chuỗi đi ngang hiếm cú sập,
+
+00:01:16.917 --> 00:01:18.882
+nên nếu dùng nó làm còi báo động nhị phân
+
+00:01:18.882 --> 00:01:20.513
+độc lập sẽ bị nhiều báo động giả —
+
+00:01:20.513 --> 00:01:21.951
+nó sinh ra để xếp hạng mức rủi
+
+00:01:21.951 --> 00:01:23.581
+ro tương đối cho tầng phân bổ vốn!
+
+00:01:24.231 --> 00:01:25.311
+Bây giờ hãy bay qua cảnh
+
+00:01:25.311 --> 00:01:26.526
+đẹp nhất toàn bộ khóa luận:
+
+00:01:26.526 --> 00:01:28.190
+so sánh bản đồ thành phố ba chiều của
+
+00:01:28.190 --> 00:01:29.675
+hai ma trận đồ thị trên tập Test.
+
+00:01:29.895 --> 00:01:32.094
+Bên trái là đồ thị tương quan tĩnh truyền thống:
+
+00:01:32.094 --> 00:01:33.790
+cả khu phố phẳng lì mờ nhạt quanh mốc
+
+00:01:33.790 --> 00:01:35.806
+không phẩy mười một đến không phẩy mười bốn,
+
+00:01:35.806 --> 00:01:37.318
+đồng nào cũng nhìn đồng nào na ná
+
+00:01:37.318 --> 00:01:38.738
+nhau nên tín hiệu bị hòa loãng.
+
+00:01:38.958 --> 00:01:40.686
+Nhìn sang bên phải là ma trận đồ
+
+00:01:40.686 --> 00:01:42.359
+thị động Top ba do DSGL tự học:
+
+00:01:42.359 --> 00:01:44.411
+hoàn toàn không hề có quy tắc ép cứng,
+
+00:01:44.411 --> 00:01:46.516
+nhưng những tòa tháp đỏ rực lập tức mọc
+
+00:01:46.516 --> 00:01:48.567
+lên dồn ba mươi đến năm mươi phần trăm
+
+00:01:48.567 --> 00:01:51.374
+chú ý vào bộ ba đầu tàu Bitcoin, Ethereum và Solana!
+
+00:01:51.594 --> 00:01:52.105
+Đồng thời,
+
+00:01:52.105 --> 00:01:53.841
+bảy trên tám đồng biến động tự gán
+
+00:01:53.841 --> 00:01:55.934
+trọng số đúng bằng không phẩy không không
+
+00:01:55.934 --> 00:01:57.619
+không không cho cụm USDT và USDC,
+
+00:01:57.619 --> 00:01:59.202
+còn hai đồng ổn định giá lại tự
+
+00:01:59.202 --> 00:02:00.529
+co cụm nội khối với nhau —
+
+00:02:00.529 --> 00:02:02.367
+một quy luật kinh tế sạch tuyệt đối!
+
+00:02:03.017 --> 00:02:04.098
+Khi có sóng dữ thật sự,
+
+00:02:04.098 --> 00:02:06.164
+mạng lưới chú ý này giúp ích ra sao? Trên cả
+
+00:02:06.164 --> 00:02:08.419
+bốn trên bốn đồng coin có phiên không tin riêng,
+
+00:02:08.419 --> 00:02:10.204
+tỷ trọng nghe láng giềng đều tăng vọt,
+
+00:02:10.204 --> 00:02:12.083
+có ý nghĩa thống kê ở Dogecoin tăng mười
+
+00:02:12.083 --> 00:02:13.820
+hai phẩy ba ba điểm phần trăm và AVAX
+
+00:02:13.820 --> 00:02:15.558
+tăng mười phẩy ba lăm điểm phần trăm.
+
+00:02:15.778 --> 00:02:16.177
+Nhờ vậy,
+
+00:02:16.177 --> 00:02:17.674
+soi kính hiển vi vào sáu phiên
+
+00:02:17.674 --> 00:02:19.070
+bán tháo nặng nhất tập Test,
+
+00:02:19.070 --> 00:02:21.614
+DSGL Best bắt đúng chiều âm tới năm trên sáu phiên!
+
+00:02:21.834 --> 00:02:23.335
+Ngoài ngày hai mươi ba tháng sáu
+
+00:02:23.335 --> 00:02:24.320
+ta đã thấy ở Tập một,
+
+00:02:24.320 --> 00:02:25.915
+còn có cú sập mạnh âm ba phẩy mười
+
+00:02:25.915 --> 00:02:27.885
+bảy phần trăm ngày hai mươi hai tháng bảy:
+
+00:02:27.885 --> 00:02:29.433
+M một vẫn báo dương không phẩy ba
+
+00:02:29.433 --> 00:02:31.075
+tám phần trăm còn DSGL cảnh báo sớm
+
+00:02:31.075 --> 00:02:32.623
+âm không phẩy năm chín phần trăm.
+
+00:02:32.843 --> 00:02:35.041
+Và cột đỏ duy nhất ngoài cùng bên phải là cú
+
+00:02:35.041 --> 00:02:37.489
+sập chớp nhoáng nội phiên ngày hai mươi sáu tháng
+
+00:02:37.489 --> 00:02:39.437
+bảy giảm âm ba phẩy tám hai phần trăm —
+
+00:02:39.437 --> 00:02:41.086
+DSGL lật trễ một ngày do dùng nến
+
+00:02:41.086 --> 00:02:42.585
+đóng cửa hai mươi bốn giờ UTC,
+
+00:02:42.585 --> 00:02:43.833
+tạo tiền đề trực tiếp cho
+
+00:02:43.833 --> 00:02:45.282
+hướng nâng cấp khung bốn giờ!
