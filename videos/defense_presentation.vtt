@@ -1,1630 +1,1201 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:01.189
+00:00:00.000 --> 00:00:01.305
 Kính thưa Quý Thầy Cô trong Hội
 
-00:00:01.189 --> 00:00:02.379
+00:00:01.305 --> 00:00:02.611
 đồng chấm khóa luận tốt nghiệp!
 
-00:00:02.639 --> 00:00:03.978
+00:00:03.031 --> 00:00:04.499
 Em tên là Nguyễn Văn Minh Khánh,
 
-00:00:03.978 --> 00:00:05.108
+00:00:04.499 --> 00:00:05.738
 sinh viên ngành Khoa học Dữ
 
-00:00:05.108 --> 00:00:06.154
+00:00:05.738 --> 00:00:06.885
 liệu và Trí tuệ Nhân tạo.
 
-00:00:06.414 --> 00:00:06.784
+00:00:07.305 --> 00:00:07.720
 Hôm nay,
 
-00:00:06.784 --> 00:00:08.031
-em xin phép báo cáo đề tài:
+00:00:07.720 --> 00:00:09.123
+em xin trình bày khóa luận:
 
-00:00:08.031 --> 00:00:09.602
+00:00:09.123 --> 00:00:10.888
 Mô hình đồ thị cảm xúc động dự báo
 
-00:00:09.602 --> 00:00:11.127
+00:00:10.888 --> 00:00:12.602
 thị trường tiền mã hóa đa kỳ hạn,
 
-00:00:11.127 --> 00:00:13.113
+00:00:12.602 --> 00:00:14.835
 dưới sự hướng dẫn của Tiến sĩ Hồ Quốc Dũng.
 
-00:00:13.963 --> 00:00:15.156
-Bài báo cáo của em gồm năm
+00:00:15.255 --> 00:00:15.889
+Nói ngắn gọn,
 
-00:00:15.156 --> 00:00:16.670
-phần gói gọn trong hai mươi phút.
+00:00:15.889 --> 00:00:18.033
+đề tài kết hợp biến động giá và sắc thái tin
 
-00:00:16.930 --> 00:00:19.146
-Trọng tâm là tám phút trình bày tiền xử
+00:00:18.033 --> 00:00:20.178
+tức trên một mạng lưới tự cập nhật mỗi ngày,
 
-00:00:19.146 --> 00:00:21.475
-lý chống rò rỉ và kiến trúc PyTorch DSGL,
+00:00:20.178 --> 00:00:21.591
+nhằm cảnh báo rủi ro giảm giá
 
-00:00:21.475 --> 00:00:23.805
-nối tiếp năm phút đối chuẩn mười cấu hình
+00:00:21.591 --> 00:00:22.615
+và hỗ trợ bảo vệ vốn.
 
-00:00:23.805 --> 00:00:25.964
-đồng dung lượng trên GPU NVIDIA L bốn.
+00:00:23.865 --> 00:00:25.603
+Tuân thủ trần không quá hai mươi phút
 
-00:00:26.224 --> 00:00:27.863
-Cuối cùng là giải phẫu đồ thị động,
+00:00:25.603 --> 00:00:26.965
+của Văn bản một chín sáu bảy,
 
-00:00:27.863 --> 00:00:30.253
-hai mươi tám cặp kiểm định H L N Diebold-Mariano và
+00:00:26.965 --> 00:00:28.703
+bài trình bày gồm năm phần và gói gọn
 
-00:00:30.253 --> 00:00:32.361
-mô phỏng mười một chiến lược trú ẩn danh mục.
+00:00:28.703 --> 00:00:30.582
+trong khoảng mười lăm đến mười bảy phút,
 
-00:00:33.211 --> 00:00:33.857
+00:00:30.582 --> 00:00:32.555
+để dành trọn thời gian trao đổi phản biện.
+
+00:00:32.975 --> 00:00:35.299
+Trọng tâm lớn nhất là quy trình làm sạch dữ
+
+00:00:35.299 --> 00:00:37.624
+liệu chống rò rỉ và kiến trúc PyTorch DSGL.
+
+00:00:38.044 --> 00:00:40.224
+Tiếp nối là phần đối chuẩn mười mô hình,
+
+00:00:40.224 --> 00:00:41.422
+giải phẫu đồ thị động,
+
+00:00:41.422 --> 00:00:42.730
+kiểm định thống kê và mô
+
+00:00:42.730 --> 00:00:44.147
+phỏng ứng dụng bảo vệ vốn.
+
+00:00:45.397 --> 00:00:46.115
 Thưa Hội đồng,
 
-00:00:33.857 --> 00:00:35.610
-dự báo danh mục tiền mã hóa đa tài sản
+00:00:46.115 --> 00:00:48.113
+dự báo đồng thời nhiều đồng tiền mã hóa
 
-00:00:35.610 --> 00:00:37.548
-đặt ra bốn thách thức thực nghiệm cốt lõi.
+00:00:48.113 --> 00:00:50.112
+gặp bốn bài toán rất khó trong thực tế.
 
-00:00:37.808 --> 00:00:40.364
-Một là phân hóa phương sai cực đoan: trên tập Train,
+00:00:50.532 --> 00:00:52.780
+Thứ nhất là chênh lệch biên độ cực lớn.
 
-00:00:40.364 --> 00:00:41.888
-độ lệch chuẩn ngày của AVAX đạt
+00:00:52.780 --> 00:00:54.509
+Hai đồng neo giá theo đô la Mỹ
 
-00:00:41.888 --> 00:00:43.166
-bốn phẩy ba lăm phần trăm,
+00:00:54.509 --> 00:00:56.412
+là USDT và USDC gần như đứng yên,
 
-00:00:43.166 --> 00:00:45.476
-chính xác là bốn phẩy ba bốn sáu sáu phần trăm,
+00:00:56.412 --> 00:00:58.545
+biến động chỉ khoảng không phẩy không
 
-00:00:45.476 --> 00:00:47.737
-gấp hai trăm tám mươi sáu lần đồng ổn định giá
+00:00:58.545 --> 00:01:00.101
+một lăm phần trăm mỗi ngày;
 
-00:00:47.737 --> 00:00:50.096
-USDC chỉ không phẩy không một năm hai phần trăm.
+00:01:00.101 --> 00:01:01.715
+trong khi đồng AVAX rung lắc
 
-00:00:50.356 --> 00:00:51.943
-Nếu gộp chung hai nhóm này vào hàm
+00:01:01.715 --> 00:01:03.214
+hơn bốn phẩy ba phần trăm,
 
-00:00:51.943 --> 00:00:53.343
-mất mát sẽ kéo giảm giả tạo từ
+00:01:03.214 --> 00:01:05.174
+tức gấp hai trăm tám mươi sáu lần.
 
-00:00:53.343 --> 00:00:54.977
-mười đến mười hai phần trăm sai số.
+00:01:05.594 --> 00:01:08.023
+Nếu trộn chung cả hai nhóm vào hàm sai số sẽ
 
-00:00:55.237 --> 00:00:56.730
-Hai là nhiễu đồng âm mã tài sản:
+00:01:08.023 --> 00:01:10.618
+làm giảm ảo từ mười đến mười hai phần trăm lỗi.
 
-00:00:56.730 --> 00:00:58.923
-truy vấn tự động khiến AVAX bị lẫn tám mươi tám
+00:01:11.038 --> 00:01:13.517
+Thứ hai là nhiễu trùng tên mã. Vì AVAX trùng
 
-00:00:58.923 --> 00:01:01.303
-phẩy không sáu phần trăm tin khúc côn cầu giải NHL,
+00:01:13.517 --> 00:01:16.165
+tên đội khúc côn cầu Colorado Avalanche của Mỹ,
 
-00:01:01.303 --> 00:01:03.589
-tương đương hai nghìn một trăm sáu mươi chín bài.
+00:01:16.165 --> 00:01:18.025
+nên có tới tám mươi tám phần trăm
 
-00:01:03.849 --> 00:01:05.299
-Ba là nghịch lý ngày thiếu tin:
+00:01:18.025 --> 00:01:19.828
+bài báo thô bị lẫn tin thể thao.
 
-00:01:05.299 --> 00:01:07.123
-trên tập Train hai trăm mười chín ngày,
+00:01:20.248 --> 00:01:21.488
+Thứ ba là nghịch lý ngày
 
-00:01:07.123 --> 00:01:08.759
-AVAX khuyết tin riêng sáu mươi phẩy
+00:01:21.488 --> 00:01:23.090
+thiếu tin. Trên tập huấn luyện,
 
-00:01:08.759 --> 00:01:09.975
-hai bảy phần trăm số ngày,
+00:01:23.090 --> 00:01:24.640
+AVAX có hơn sáu mươi phần trăm
 
-00:01:09.975 --> 00:01:11.939
-nhưng xác suất ngày kế tiếp biến động mạnh
+00:01:24.640 --> 00:01:26.035
+số ngày không có tin riêng,
 
-00:01:11.939 --> 00:01:13.576
-từ ba phần trăm trở lên vẫn tới hai
+00:01:26.035 --> 00:01:28.464
+nhưng hôm sau giá vẫn giật mạnh từ ba phần trăm
 
-00:01:13.576 --> 00:01:15.446
-mươi chín phẩy bảy bảy phần trăm ở AVAX,
+00:01:28.464 --> 00:01:30.582
+trở lên tới gần ba mươi phần trăm số lần,
 
-00:01:15.446 --> 00:01:17.691
-từng sập sâu âm mười hai phẩy bốn lăm phần trăm,
+00:01:30.582 --> 00:01:32.339
+từng sập âm mười hai phẩy năm phần
 
-00:01:17.691 --> 00:01:19.421
-và ba mươi tám phẩy bốn sáu phần trăm
+00:01:32.339 --> 00:01:34.148
+trăm vì chịu lan truyền từ Bitcoin.
 
-00:01:19.421 --> 00:01:21.198
-ở ADA do tương quan chặt từ không phẩy
+00:01:34.568 --> 00:01:36.617
+Thứ tư là sự cứng nhắc của mạng liên kết
 
-00:01:21.198 --> 00:01:23.255
-bảy chín đến không phẩy chín ba với Bitcoin.
+00:01:36.617 --> 00:01:38.666
+cố định khi thị trường đổi chiều. Từ đó,
 
-00:01:23.515 --> 00:01:24.635
-Bốn là sự cứng nhắc của đồ
+00:01:38.666 --> 00:01:41.380
+khóa luận giải quyết bốn câu hỏi nghiên cứu bên phải,
 
-00:01:24.635 --> 00:01:26.014
-thị tĩnh khi thị trường đổi pha.
+00:01:41.380 --> 00:01:42.610
+dự báo lợi suất một, ba,
 
-00:01:26.274 --> 00:01:26.588
-Từ đó,
+00:01:42.610 --> 00:01:44.659
+bảy ngày rồi nối sang cơ chế trú ẩn vốn.
 
-00:01:26.588 --> 00:01:28.103
-đề tài giải quyết bốn câu hỏi
+00:01:45.909 --> 00:01:47.997
+Qua ba mươi hai công trình trong và ngoài nước,
 
-00:01:28.103 --> 00:01:29.149
-R Q một đến R Q bốn,
+00:01:47.997 --> 00:01:49.463
+các hướng nghiên cứu hiện có tiến
 
-00:01:29.149 --> 00:01:31.030
-đối sánh trên thang chín mô hình đối
+00:01:49.463 --> 00:01:50.707
+hóa qua bốn nhánh trên bảng.
 
-00:01:31.030 --> 00:01:33.121
-chứng với mười cấu hình đồng dung lượng,
+00:01:51.127 --> 00:01:53.414
+Nhánh một chỉ dùng lịch sử giá và khối lượng của
 
-00:01:33.121 --> 00:01:34.532
-dự báo lợi suất kỳ hạn một,
+00:01:53.414 --> 00:01:55.940
+từng đồng tiền riêng lẻ. Cách này đặt chuẩn đối chứng
 
-00:01:34.532 --> 00:01:35.995
-ba và bảy ngày rồi điều tiết
+00:01:55.940 --> 00:01:58.370
+rất chặt với mô hình tuyến tính và bước ngẫu nhiên,
 
-00:01:35.995 --> 00:01:37.302
-trú ẩn sang USDT và USDC.
+00:01:58.370 --> 00:02:00.229
+nhưng hoàn toàn mù trước cú sốc tin tức
 
-00:01:38.152 --> 00:01:39.723
-Qua khảo cứu ba mươi hai tài liệu tham
+00:02:00.229 --> 00:02:01.754
+như lãi suất Mỹ hay pháp lý SEC.
 
-00:01:39.723 --> 00:01:41.377
-khảo quốc tế và trong nước tại Phần hai,
+00:02:02.174 --> 00:02:03.946
+Nhánh hai ghép thêm cảm xúc tin tức
 
-00:01:41.377 --> 00:01:43.568
-các hướng tiếp cận hiện hữu chia làm bốn nhánh chính.
+00:02:03.946 --> 00:02:05.971
+bằng FinBERT vào từng đồng coin độc lập,
 
-00:01:43.828 --> 00:01:44.316
-Nhánh một,
+00:02:05.971 --> 00:02:07.844
+nhưng dễ nhiễu bởi tin đồng âm và bất
 
-00:01:44.316 --> 00:01:46.169
-như Seabe hai nghìn không trăm hai ba,
+00:02:07.844 --> 00:02:09.919
+lực khi đồng tiền không có bài báo riêng.
 
-00:01:46.169 --> 00:01:47.974
-Bouteska hai nghìn không trăm hai tư,
+00:02:10.339 --> 00:02:12.378
+Nhánh ba nối các đồng tiền thành đồ thị,
 
-00:01:47.974 --> 00:01:49.681
-Zeng hai nghìn không trăm hai ba và
+00:02:12.378 --> 00:02:14.671
+song chủ yếu dùng tương quan lịch sử cố định,
 
-00:01:49.681 --> 00:01:51.290
-Trần hai nghìn không trăm hai tư,
+00:02:14.671 --> 00:02:16.812
+không xoay chuyển kịp khi xảy ra bán tháo.
 
-00:01:51.290 --> 00:01:53.144
-chỉ dùng chuỗi giá OHLCV hoặc thống kê
+00:02:17.232 --> 00:02:19.194
+Nhánh bốn mới nhất kết hợp ngôn ngữ với
 
-00:01:53.144 --> 00:01:54.997
-định lượng trên từng đồng tiền cô lập.
+00:02:19.194 --> 00:02:20.805
+mạng đồ thị và dự báo đa kỳ hạn,
 
-00:01:55.257 --> 00:01:57.030
-Cách làm này mù thông tin trước các cú
+00:02:20.805 --> 00:02:22.314
+nhưng vẫn chưa mổ xẻ cơ chế bù
 
-00:01:57.030 --> 00:01:58.522
-sốc pháp lý SEC hay lãi suất Mỹ,
+00:02:22.314 --> 00:02:24.176
+đắp ngày thiếu tin và chưa kiểm chứng
 
-00:01:58.522 --> 00:02:00.341
-đồng thời nhắc ta rằng mọi mạng học sâu
+00:02:24.176 --> 00:02:25.937
+hiệu quả kinh tế sau phí giao dịch.
 
-00:02:00.341 --> 00:02:02.160
-đều phải đối chứng sòng phẳng với chuẩn
+00:02:27.187 --> 00:02:28.946
+Khóa luận giải quyết đồng bộ bốn khoảng
 
-00:02:02.160 --> 00:02:04.073
-tuyến tính điều chuẩn và bước ngẫu nhiên.
+00:02:28.946 --> 00:02:30.480
+trống đó bằng bốn đóng góp cụ thể.
 
-00:02:04.333 --> 00:02:04.815
-Nhánh hai,
+00:02:30.900 --> 00:02:32.906
+Một là bộ lọc ngữ cảnh miền loại chính
 
-00:02:04.815 --> 00:02:07.032
-như Valencia hai nghìn không trăm mười chín và
+00:02:32.906 --> 00:02:34.859
+xác ba nghìn chín trăm lẻ hai bài báo
 
-00:02:07.032 --> 00:02:09.346
-Girsang hai nghìn không trăm hai ba với FinBERT,
+00:02:34.859 --> 00:02:36.759
+đồng âm trước khi chấm điểm cảm xúc.
 
-00:02:09.346 --> 00:02:10.743
-ghép nối phẳng véc-tơ cảm xúc
+00:02:37.179 --> 00:02:38.808
+Hai là khối đồ thị động tự cập
 
-00:02:10.743 --> 00:02:12.093
-vào từng đồng coin riêng lẻ;
+00:02:38.808 --> 00:02:40.546
+nhật mỗi ngày kèm cờ báo có tin,
 
-00:02:12.093 --> 00:02:14.117
-cách này dễ quá khớp khi đổi chế độ và bất
+00:02:40.546 --> 00:02:42.990
+giúp đồng tiền vắng tin chủ động thu tín hiệu
 
-00:02:14.117 --> 00:02:16.624
-lực khi altcoin rơi vào ngày không có bài báo riêng.
+00:02:42.990 --> 00:02:45.433
+từ các đồng đầu tàu như Bitcoin hay Ethereum.
 
-00:02:16.884 --> 00:02:17.281
-Nhánh ba,
+00:02:45.853 --> 00:02:47.364
+Ba là thang đối chuẩn công bằng
 
-00:02:17.281 --> 00:02:19.403
-như Papadimitriou hai nghìn không trăm hai mươi,
+00:02:47.364 --> 00:02:48.826
+mười cấu hình đồng cỡ tham số,
 
-00:02:19.403 --> 00:02:20.995
-Patel hai nghìn không trăm hai tư và
+00:02:48.826 --> 00:02:50.776
+phân rã bốn tầng rủi ro cùng ma trận hai
 
-00:02:20.995 --> 00:02:22.498
-Zhou hai nghìn không trăm hai lăm,
+00:02:50.776 --> 00:02:52.920
+mươi tám cặp kiểm định thống kê nghiêm ngặt.
 
-00:02:22.498 --> 00:02:24.310
-đưa đồ thị liên tài sản vào mô hình nhưng
+00:02:53.340 --> 00:02:55.203
+Bốn là giữ USDT và USDC làm mốc
 
-00:02:24.310 --> 00:02:26.300
-chủ yếu dùng tương quan lợi suất lịch sử tĩnh
+00:02:55.203 --> 00:02:57.668
+thanh khoản nhưng tách khỏi hàm chấm lỗi,
 
-00:02:26.300 --> 00:02:28.422
-hoặc thiếu tín hiệu ngữ nghĩa tin tức dẫn đường.
+00:02:57.668 --> 00:03:00.012
+rồi dùng chính hai đồng này làm két trú
 
-00:02:28.682 --> 00:02:29.140
-Nhánh bốn,
+00:03:00.012 --> 00:03:01.935
+ẩn khi hệ thống cảnh báo rủi ro.
 
-00:02:29.140 --> 00:02:31.388
-như Das hai nghìn không trăm hai lăm kết hợp ngôn
+00:03:03.185 --> 00:03:04.604
+Bước sang Phần ba về dữ liệu và
 
-00:02:31.388 --> 00:02:33.361
-ngữ với mạng nơ-ron đồ thị và Lim hai nghìn
+00:03:04.604 --> 00:03:06.527
+phương pháp. Toàn bộ thực nghiệm xuất phát
 
-00:02:33.361 --> 00:02:35.196
-không trăm hai mốt cho dự báo đa kỳ hạn,
+00:03:06.527 --> 00:03:07.992
+từ bốn tệp dữ liệu gốc bất biến,
 
-00:02:35.196 --> 00:02:37.123
-vẫn chưa bóc tách định lượng cơ chế bù đắp
+00:03:07.992 --> 00:03:10.052
+gồm hơn mười tám nghìn dòng giá trong năm năm
 
-00:02:37.123 --> 00:02:38.958
-ngày thiếu tin và chưa nối sang bài toán
+00:03:10.052 --> 00:03:12.020
+của mười đồng coin và gần một trăm bốn mươi
 
-00:02:38.958 --> 00:02:40.610
-phân bổ trú ẩn có trừ phí giao dịch.
+00:03:12.020 --> 00:03:13.989
+bảy nghìn bản tin trên mười tám trang tính.
 
-00:02:41.460 --> 00:02:42.288
-Từ bảng đối chiếu đó,
+00:03:14.409 --> 00:03:15.519
+Em đi qua ba chốt chặn
 
-00:02:42.288 --> 00:02:43.550
-khóa luận xác định và giải quyết
+00:03:15.519 --> 00:03:16.933
+làm sạch tất định. Thứ nhất,
 
-00:02:43.550 --> 00:02:45.050
-trọn vẹn bốn khoảng trống thực nghiệm.
+00:03:16.933 --> 00:03:18.549
+quy đổi toàn bộ dấu thời gian về
 
-00:02:45.310 --> 00:02:47.124
-Thứ nhất là khoảng trống ngữ liệu đồng âm:
+00:03:18.549 --> 00:03:20.215
+đúng giờ đóng cửa hai mươi ba giờ
 
-00:02:47.124 --> 00:02:48.851
-em xây dựng bộ lọc từ điển ngữ cảnh miền
+00:03:20.215 --> 00:03:22.083
+năm mươi chín phút chuẩn quốc tế UTC,
 
-00:02:48.851 --> 00:02:50.708
-loại bỏ chính xác ba nghìn chín trăm lẻ hai
+00:03:22.083 --> 00:03:23.396
+bảo đảm tin ngày mai không
 
-00:02:50.708 --> 00:02:52.609
-bài báo lệch miền trước khi đưa vào FinBERT.
+00:03:23.396 --> 00:03:24.608
+bao giờ lọt vào hôm nay.
 
-00:02:52.869 --> 00:02:55.283
-Thứ hai là khoảng trống lan truyền phiên khuyết tin:
-
-00:02:55.283 --> 00:02:56.862
-thiết kế khối học đồ thị động thưa
-
-00:02:56.862 --> 00:02:58.022
-A t sparse với k bằng ba,
-
-00:02:58.022 --> 00:02:59.044
-lớn hơn hoặc bằng hai,
-
-00:02:59.044 --> 00:03:00.390
-kết hợp biến cờ báo có tin để
-
-00:03:00.390 --> 00:03:02.062
-nút thiếu tin chủ động thu nhận xung
-
-00:03:02.062 --> 00:03:03.408
-lực từ các đồng tiền dẫn dắt.
-
-00:03:03.668 --> 00:03:04.877
-Thứ ba là khoảng trống đối
-
-00:03:04.877 --> 00:03:06.272
-chuẩn dưới dịch chuyển chế độ:
-
-00:03:06.272 --> 00:03:07.853
-thiết lập thang đối chuẩn mười cấu
-
-00:03:07.853 --> 00:03:09.341
-hình đồng dung lượng D không ba,
-
-00:03:09.341 --> 00:03:11.107
-phân rã bốn tầng rủi ro và ma trận hai
-
-00:03:11.107 --> 00:03:13.525
-mươi tám cặp kiểm định đối xứng Diebold-Mariano hiệu
-
-00:03:13.525 --> 00:03:14.920
-chỉnh H L N trên cả ba kỳ hạn.
-
-00:03:15.180 --> 00:03:17.513
-Thứ tư là khoảng trống quản trị rủi ro thực tiễn:
-
-00:03:17.513 --> 00:03:19.132
-giữ USDT và USDC làm nút neo thanh
-
-00:03:19.132 --> 00:03:20.893
-khoản trên đồ thị nhưng tách khỏi hàm
-
-00:03:20.893 --> 00:03:22.607
-mất mát theo quyết định D không một,
-
-00:03:22.607 --> 00:03:24.226
-và dùng chính hai nút này làm kênh
-
-00:03:24.226 --> 00:03:25.559
-trú ẩn theo ba hồ sơ khẩu vị
-
-00:03:25.559 --> 00:03:27.082
-rủi ro ở quyết định D không bốn.
-
-00:03:27.932 --> 00:03:29.808
-Bước sang Phần ba về dữ liệu và phương pháp:
-
-00:03:29.808 --> 00:03:31.855
-toàn bộ thực nghiệm xuất phát từ bốn tệp dữ liệu
-
-00:03:31.855 --> 00:03:33.730
-gốc bất biến gồm mười tám nghìn hai trăm bảy
-
-00:03:33.730 --> 00:03:35.734
-mươi dòng giá của mười đồng coin trong năm năm,
-
-00:03:35.734 --> 00:03:37.482
-tức một nghìn tám trăm hai mươi bảy ngày,
-
-00:03:37.482 --> 00:03:39.528
-và một trăm bốn mươi sáu nghìn tám trăm sáu mươi
-
-00:03:39.528 --> 00:03:41.446
-tám bản ghi tin tức trên mười tám trang tính.
-
-00:03:41.706 --> 00:03:42.923
-Em thực hiện ba bước tiền
-
-00:03:42.923 --> 00:03:44.139
-xử lý tất định. Bước một,
-
-00:03:44.139 --> 00:03:46.231
-chuẩn hóa toàn bộ dấu thời gian hỗn hợp múi
-
-00:03:46.231 --> 00:03:48.079
-giờ UTC cộng bảy về chuẩn đóng nến hai
-
-00:03:48.079 --> 00:03:49.976
-mươi ba giờ năm mươi chín phút năm mươi
-
-00:03:49.976 --> 00:03:51.825
-chín giây UTC và loại năm bản ghi lỗi.
-
-00:03:52.085 --> 00:03:52.542
-Bước hai,
-
-00:03:52.542 --> 00:03:54.167
-khử tám nghìn chín trăm bốn mươi
-
-00:03:54.167 --> 00:03:55.791
-bốn bài đăng trùng lặp. Bước ba,
-
-00:03:55.791 --> 00:03:57.416
-lọc ngữ nghĩa theo miền tài sản,
-
-00:03:57.416 --> 00:03:59.752
-loại bỏ ba nghìn chín trăm lẻ hai tin đồng âm:
-
-00:03:59.752 --> 00:04:01.783
-tiêu biểu là tám mươi tám phẩy không sáu
-
-00:04:01.783 --> 00:04:03.509
-phần trăm tin khúc côn cầu ở AVAX,
-
-00:04:03.509 --> 00:04:05.591
-ba mươi tám phẩy hai hai phần trăm ở ADA,
-
-00:04:05.591 --> 00:04:07.774
-hai mươi bảy phẩy chín lăm phần trăm ở DOGE
-
-00:04:07.774 --> 00:04:09.653
-và chín phẩy chín ba phần trăm ở SOL.
-
-00:04:09.913 --> 00:04:11.577
-Vì các luồng tin chỉ phủ đồng bộ từ cuối
-
-00:04:11.577 --> 00:04:13.406
-tháng chín năm hai nghìn không trăm hai lăm,
-
-00:04:13.406 --> 00:04:14.862
-em tuyệt đối không gán nhãn cảm xúc
-
-00:04:14.862 --> 00:04:16.359
-giả bằng không cho bốn năm trước đó.
-
-00:04:16.619 --> 00:04:17.111
-Thay vào đó,
-
-00:04:17.111 --> 00:04:18.835
-em cắt đúng vùng giao thoa đồng bộ ba trăm
-
-00:04:18.835 --> 00:04:20.600
-mười ba ngày UTC từ ngày hai mươi sáu tháng
-
-00:04:20.600 --> 00:04:22.487
-chín năm hai nghìn không trăm hai lăm đến ngày
-
-00:04:22.487 --> 00:04:24.416
-bốn tháng tám năm hai nghìn không trăm hai sáu,
-
-00:04:24.416 --> 00:04:26.304
-thu được một trăm ba mươi bốn nghìn không trăm
-
-00:04:26.304 --> 00:04:28.068
-mười bảy bản tin sạch toàn tập và chính xác
-
-00:04:28.068 --> 00:04:29.587
-một trăm ba mươi ba nghìn ba trăm sáu
-
-00:04:29.587 --> 00:04:31.310
-mươi ba bản ghi sạch trong vùng giao thoa.
-
-00:04:32.160 --> 00:04:33.423
-Phân tích thống kê chỉ trên tập
-
-00:04:33.423 --> 00:04:34.646
-Train hai trăm mười chín ngày,
-
-00:04:34.646 --> 00:04:35.623
-tuân thủ quy tắc L không
-
-00:04:35.623 --> 00:04:36.805
-bảy không nhìn trộm tập Test,
-
-00:04:36.805 --> 00:04:38.476
-dẫn tới hai quyết định thiết kế nền tảng.
-
-00:04:38.736 --> 00:04:40.011
-Với quyết định D không một,
-
-00:04:40.011 --> 00:04:41.663
-biểu đồ phân phối lợi suất cho thấy
-
-00:04:41.663 --> 00:04:43.410
-tám đồng tiền biến động trải rộng qua
-
-00:04:43.410 --> 00:04:44.827
-mốc âm ba và âm năm phần trăm,
-
-00:04:44.827 --> 00:04:46.810
-trong khi USDT có độ lệch chuẩn không phẩy
-
-00:04:46.810 --> 00:04:48.652
-không hai bảy bảy phần trăm và USDC chỉ
-
-00:04:48.652 --> 00:04:50.493
-không phẩy không một năm hai phần trăm,
-
-00:04:50.493 --> 00:04:52.146
-co thành vạch thẳng đứng sát không.
-
-00:04:52.406 --> 00:04:52.713
-Do đó,
-
-00:04:52.713 --> 00:04:54.964
-em giữ đủ mười nút trên đồ thị nhưng áp dụng
-
-00:04:54.964 --> 00:04:57.010
-mặt nạ nhị phân c i chỉ tính hàm mất mát
-
-00:04:57.010 --> 00:04:59.414
-và sai số dự báo chính trên tám đồng biến động.
-
-00:04:59.674 --> 00:05:00.880
-Với quyết định D không hai,
-
-00:05:00.880 --> 00:05:03.203
-đối sánh ba phương án ngưỡng trên một nghìn bảy trăm
-
-00:05:03.203 --> 00:05:05.347
-bốn mươi bốn mẫu tập Train xác định phương án A,
-
-00:05:05.347 --> 00:05:06.597
-gồm các mốc âm một phẩy năm,
-
-00:05:06.597 --> 00:05:07.714
-âm ba và âm năm phần trăm
-
-00:05:07.714 --> 00:05:08.741
-nhân căn bậc hai của h,
-
-00:05:08.741 --> 00:05:10.393
-là cân đối nhất với mười tám phẩy bốn
-
-00:05:10.393 --> 00:05:12.180
-bảy phần trăm sự kiện cảnh báo giảm giá.
-
-00:05:12.440 --> 00:05:13.921
-Còn về nghịch lý ngày không tin
-
-00:05:13.921 --> 00:05:15.593
-trên Train hai trăm mười chín ngày:
-
-00:05:15.593 --> 00:05:17.074
-dù vắng tin riêng sáu mươi phẩy
-
-00:05:17.074 --> 00:05:18.316
-hai bảy phần trăm số ngày,
-
-00:05:18.316 --> 00:05:19.844
-xác suất ngày kế tiếp giật từ ba
-
-00:05:19.844 --> 00:05:21.468
-phần trăm trở lên của AVAX vẫn tới
-
-00:05:21.468 --> 00:05:23.236
-hai mươi chín phẩy bảy bảy phần trăm,
-
-00:05:23.236 --> 00:05:25.529
-sập sâu nhất âm mười hai phẩy bốn lăm phần trăm,
-
-00:05:25.529 --> 00:05:27.774
-còn ADA đạt ba mươi tám phẩy bốn sáu phần trăm.
-
-00:05:28.034 --> 00:05:29.855
-Ma trận tương quan cùng ngày khẳng định các
-
-00:05:29.855 --> 00:05:31.676
-đồng thiếu tin vẫn tương quan từ không phẩy
-
-00:05:31.676 --> 00:05:33.539
-bảy chín đến không phẩy chín ba với Bitcoin,
-
-00:05:33.539 --> 00:05:35.529
-đặt cơ sở trực tiếp cho khối đồ thị truyền tin.
-
-00:05:36.379 --> 00:05:38.007
-Trên một trăm ba mươi ba nghìn ba
-
-00:05:38.007 --> 00:05:39.486
-trăm sáu mươi ba bản ghi sạch,
-
-00:05:39.486 --> 00:05:41.903
-em gom chín mươi bốn nghìn chín trăm sáu mươi sáu
-
-00:05:41.903 --> 00:05:43.974
-chuỗi văn bản độc nhất và chạy suy luận mô
-
-00:05:43.974 --> 00:05:46.292
-hình ProsusAI FinBERT ở độ chính xác bán phần F
-
-00:05:46.292 --> 00:05:48.560
-P mười sáu trên GPU Google Colab NVIDIA L bốn,
-
-00:05:48.560 --> 00:05:50.681
-hoàn tất trong một trăm phẩy mười một giây.
-
-00:05:50.941 --> 00:05:52.819
-Kết quả trên tập Train cho thấy FinBERT
-
-00:05:52.819 --> 00:05:54.601
-phân tách rất chuẩn sắc thái kinh tế:
-
-00:05:54.601 --> 00:05:56.287
-tin Sự kiện lớn nghiêng âm sâu nhất
-
-00:05:56.287 --> 00:05:57.828
-ở âm không phẩy hai bảy năm một,
-
-00:05:57.828 --> 00:05:59.899
-Kinh tế Mỹ âm không phẩy không chín ba một,
-
-00:05:59.899 --> 00:06:02.163
-báo chí ngành cân bằng quanh không như Coindesk
-
-00:06:02.163 --> 00:06:03.993
-cộng không phẩy không không bốn bảy và
-
-00:06:03.993 --> 00:06:06.401
-Cointelegraph âm không phẩy không không không bảy,
-
-00:06:06.401 --> 00:06:07.653
-còn tin Quỹ ETF tích cực ở
-
-00:06:07.653 --> 00:06:09.291
-cộng không phẩy một bảy bảy không.
-
-00:06:09.551 --> 00:06:09.848
-Từ đó,
-
-00:06:09.848 --> 00:06:12.278
-mỗi nút mỗi ngày được biểu diễn bởi đúng mười hai
-
-00:06:12.278 --> 00:06:14.510
-đặc trưng nhân quả chia làm ba nhóm cân bằng:
-
-00:06:14.510 --> 00:06:16.245
-bốn đặc trưng giá khối lượng OHLCV,
-
-00:06:16.245 --> 00:06:17.584
-bốn đặc trưng cảm xúc vi mô
-
-00:06:17.584 --> 00:06:18.923
-kèm cờ nhị phân báo có tin,
-
-00:06:18.923 --> 00:06:20.460
-và bốn đặc trưng cảm xúc vĩ mô.
-
-00:06:20.720 --> 00:06:22.849
-Cửa sổ trượt mười bốn ngày được cắt không vùng
-
-00:06:22.849 --> 00:06:24.699
-chết thành hai trăm lẻ năm cửa sổ Train,
-
-00:06:24.699 --> 00:06:26.226
-bốn mươi bảy cửa sổ Validation và
-
-00:06:26.226 --> 00:06:27.383
-bốn mươi tám cửa sổ Test,
-
-00:06:27.383 --> 00:06:29.373
-tương ứng một nghìn không trăm tám mươi tám
-
-00:06:29.373 --> 00:06:31.223
-điểm hợp lệ của tám đồng coin biến động,
-
-00:06:31.223 --> 00:06:32.889
-dưới sự bảo vệ của bảy quy tắc chống
-
-00:06:32.889 --> 00:06:34.416
-rò rỉ L không một đến L không bảy
-
-00:06:34.416 --> 00:06:36.035
-và ba mươi sáu bài kiểm thử đơn vị.
-
-00:06:36.885 --> 00:06:38.486
-Đây là kiến trúc tổng thể của mô
-
-00:06:38.486 --> 00:06:40.137
-hình đồ thị cảm xúc động DSGL cài
-
-00:06:40.137 --> 00:06:41.987
-đặt trên PyTorch ở Hình một chấm một.
-
-00:06:42.247 --> 00:06:44.257
-Ở cấu hình tối ưu đồng dung lượng với d e
-
-00:06:44.257 --> 00:06:46.316
-bằng hai mươi bốn và d h bằng ba mươi hai,
-
-00:06:46.316 --> 00:06:48.130
-DSGL Best chỉ dùng đúng tám nghìn năm
-
-00:06:48.130 --> 00:06:49.846
-trăm bảy mươi mốt tham số khả huấn,
-
-00:06:49.846 --> 00:06:52.003
-gọn hơn gần ba lần so với hai mươi bốn nghìn
-
-00:06:52.003 --> 00:06:54.405
-chín trăm chín mươi lăm tham số của bản mặc định,
-
-00:06:54.405 --> 00:06:55.876
-và tương đương với M năm M T G
-
-00:06:55.876 --> 00:06:57.543
-N N tám nghìn hai trăm tám mươi ba
-
-00:06:57.543 --> 00:06:59.112
-tham số cùng M ba Static GCN GRU
-
-00:06:59.112 --> 00:07:00.926
-bảy nghìn bốn trăm mười chín tham số.
-
-00:07:01.186 --> 00:07:02.730
-Nhận lô ten-xơ đầu vào bốn chiều kích
-
-00:07:02.730 --> 00:07:04.233
-thước B nhân mười bốn ngày nhân mười
-
-00:07:04.233 --> 00:07:05.653
-đồng coin nhân mười hai đặc trưng,
-
-00:07:05.653 --> 00:07:07.072
-dữ liệu đi qua năm khối liên hoàn.
-
-00:07:07.332 --> 00:07:10.067
-Khối một Multimodal Node Encoder tách riêng bốn biến thị
-
-00:07:10.067 --> 00:07:12.314
-trường và tám biến cảm xúc qua hai nhánh chiếu
-
-00:07:12.314 --> 00:07:14.464
-phi tuyến GELU song song để tín hiệu giá tần
-
-00:07:14.464 --> 00:07:16.369
-suất cao không lấn át tín hiệu văn bản,
-
-00:07:16.369 --> 00:07:18.127
-sau đó cộng véc-tơ định danh nút khả
-
-00:07:18.127 --> 00:07:19.739
-huấn e i và chuẩn hóa Layer Norm.
-
-00:07:19.999 --> 00:07:21.721
-Sau Khối một là đường rẽ đôi cốt lõi:
-
-00:07:21.721 --> 00:07:23.258
-biểu diễn nút vừa đi vào Khối hai
-
-00:07:23.258 --> 00:07:24.654
-để tự suy diễn ma trận kề động
-
-00:07:24.654 --> 00:07:26.377
-thưa A tau sparse ngay tại phiên tau,
-
-00:07:26.377 --> 00:07:28.285
-vừa đi vào Khối ba a tích chập không gian
-
-00:07:28.285 --> 00:07:30.427
-thặng dư để truyền tin giữa các láng giềng kèm
-
-00:07:30.427 --> 00:07:32.661
-nhánh cộng tắt bảo hiểm khi thị trường đi ngang.
-
-00:07:32.921 --> 00:07:33.390
-Tiếp đến,
-
-00:07:33.390 --> 00:07:35.264
-Khối ba b Temporal GRU tích lũy động
-
-00:07:35.264 --> 00:07:37.138
-lượng dọc theo cửa sổ mười bốn ngày,
-
-00:07:37.138 --> 00:07:39.169
-trước khi Khối bốn là mạng MLP hai tầng
-
-00:07:39.169 --> 00:07:41.043
-GELU dự báo đồng thời ba kỳ hạn một,
-
-00:07:41.043 --> 00:07:42.605
-ba và bảy ngày rồi chuyển sang
-
-00:07:42.605 --> 00:07:44.063
-tầng quyết định D không bốn.
-
-00:07:44.913 --> 00:07:46.811
-Đi sâu vào cơ chế toán học của Khối hai:
-
-00:07:46.811 --> 00:07:47.617
-tại mỗi ngày tau,
-
-00:07:47.617 --> 00:07:49.420
-mô hình tính ma trận tự chú ý có hướng
-
-00:07:49.420 --> 00:07:51.176
-bằng hàm Softmax của Q tau nhân K tau
-
-00:07:51.176 --> 00:07:52.836
-chuyển vị chia căn bậc hai của d a.
-
-00:07:53.096 --> 00:07:54.869
-Sau đó ma trận này được pha trộn lồi với
-
-00:07:54.869 --> 00:07:57.130
-tiên nghiệm tương quan không âm tính riêng trên tập
-
-00:07:57.130 --> 00:07:59.302
-Train theo hệ số trộn lambda bằng không phẩy năm.
-
-00:07:59.562 --> 00:08:01.553
-Để khử nhiễu hòa loãng giữa một trăm cặp cạnh,
-
-00:08:01.553 --> 00:08:03.458
-em áp dụng toán tử làm thưa Top k ngoài chỗ,
-
-00:08:03.458 --> 00:08:05.276
-giữ lại đúng k bằng ba láng giềng lớn nhất
-
-00:08:05.276 --> 00:08:07.310
-trên mỗi hàng rồi chuẩn hóa tổng hàng bằng một.
-
-00:08:07.570 --> 00:08:09.483
-Một bất biến toán học rất quan trọng em đã
-
-00:08:09.483 --> 00:08:11.168
-chứng minh và cài kiểm thử tự động là
-
-00:08:11.168 --> 00:08:12.944
-ràng buộc k phải lớn hơn hoặc bằng hai.
-
-00:08:13.204 --> 00:08:14.399
-Bởi vì nếu đặt k bằng một,
-
-00:08:14.399 --> 00:08:16.283
-phép chia chuẩn hóa hàng sẽ rút gọn tử số
-
-00:08:16.283 --> 00:08:18.075
-và mẫu số thành hằng số một phẩy không,
-
-00:08:18.075 --> 00:08:20.188
-làm đạo hàm của hàm mất mát theo ma trận trọng
-
-00:08:20.188 --> 00:08:22.026
-số W Q bị triệt tiêu về không hoàn toàn.
-
-00:08:22.286 --> 00:08:22.966
-Với k bằng ba,
-
-00:08:22.966 --> 00:08:24.034
-mô hình vừa lọc bỏ bảy
-
-00:08:24.034 --> 00:08:25.491
-mươi phần trăm cạnh nhiễu yếu,
-
-00:08:25.491 --> 00:08:26.753
-vừa bảo toàn dòng đạo hàm,
-
-00:08:26.753 --> 00:08:28.598
-tạo ra ma trận đồ thị động sắc nét hơn
-
-00:08:28.598 --> 00:08:30.783
-hẳn ma trận tương quan tĩnh mờ nhạt bên trái.
-
-00:08:31.633 --> 00:08:32.564
-Ở đầu ra huấn luyện,
-
-00:08:32.564 --> 00:08:34.426
-mọi mạng học sâu đều tối ưu cùng một hàm
-
-00:08:34.426 --> 00:08:36.473
-mất mát liên hợp gồm không phẩy bảy MSE cộng
-
-00:08:36.473 --> 00:08:38.894
-không phẩy ba Huber với ngưỡng delta bằng không phẩy
-
-00:08:38.894 --> 00:08:40.709
-không năm nhằm giảm nhạy cảm với các cú
-
-00:08:40.709 --> 00:08:42.617
-sập ngoại lai dưới âm bốn mươi phần trăm.
-
-00:08:42.877 --> 00:08:44.902
-Hàm mất mát nhân với mặt nạ kép để khóa chặt
-
-00:08:44.902 --> 00:08:46.881
-ranh giới phân tập theo luật L không hai và
-
-00:08:46.881 --> 00:08:49.320
-tách hai đồng stablecoin theo quyết định D không một.
-
-00:08:49.580 --> 00:08:50.418
-Sau khi suy luận,
-
-00:08:50.418 --> 00:08:52.391
-dự báo ba kỳ hạn được chuẩn hóa theo căn
-
-00:08:52.391 --> 00:08:54.462
-bậc hai của h rồi cộng thêm thành phần lây
-
-00:08:54.462 --> 00:08:56.582
-nhiễm giảm giá lan qua các cạnh đồ thị động
-
-00:08:56.582 --> 00:08:58.604
-với hệ số gamma bằng không phẩy ba lăm để
-
-00:08:58.604 --> 00:09:00.429
-tạo thành điểm rủi ro tổng hợp R t i.
-
-00:09:00.689 --> 00:09:02.503
-Hai ngưỡng cắt phân vị q thấp và q
-
-00:09:02.503 --> 00:09:05.010
-cao được ước lượng duy nhất trên tập Validation
-
-00:09:05.010 --> 00:09:06.824
-để điều tiết tỷ trọng sang USDT và
-
-00:09:06.824 --> 00:09:08.478
-USDC cho ba khẩu vị nhà đầu tư,
-
-00:09:08.478 --> 00:09:10.773
-có tính trôi dạt tỷ trọng cuối phiên và trừ
-
-00:09:10.773 --> 00:09:12.960
-phí giao dịch một chiều mười điểm cơ bản.
-
-00:09:13.810 --> 00:09:15.253
-Bước sang Phần bốn về kết quả thực
-
-00:09:15.253 --> 00:09:17.035
-nghiệm trên Google Colab và PyTorch qua ba
-
-00:09:17.035 --> 00:09:18.350
-hạt giống độc lập bốn mươi hai,
-
-00:09:18.350 --> 00:09:19.326
-một trăm hai mươi ba và
-
-00:09:19.326 --> 00:09:20.556
-hai nghìn không trăm hai sáu.
-
-00:09:20.816 --> 00:09:22.936
-Trên bốn mươi bảy cửa sổ tập Validation,
-
-00:09:22.936 --> 00:09:24.896
-em đối sánh chín mô hình đã khớp đồng
-
-00:09:24.896 --> 00:09:26.963
-dung lượng hai mươi bốn và ba mươi hai,
-
-00:09:26.963 --> 00:09:29.241
-từ các chuẩn thống kê M không a, M không b,
-
-00:09:29.241 --> 00:09:30.301
-M không c Ridge VAR,
-
-00:09:30.301 --> 00:09:32.420
-đến các mạng học sâu M một, M hai, M ba,
-
-00:09:32.420 --> 00:09:33.162
-M bốn DLinear,
-
-00:09:33.162 --> 00:09:34.645
-M năm M T G N N đạt RMSE sáu
-
-00:09:34.645 --> 00:09:37.030
-phẩy bảy không bốn chín phần trăm và độ chính
-
-00:09:37.030 --> 00:09:39.414
-xác hướng năm mươi bốn phẩy ba lăm phần trăm,
-
-00:09:39.414 --> 00:09:40.792
-cho tới DSGL bản mặc định.
-
-00:09:41.052 --> 00:09:43.161
-Khảo sát tám cấu hình lưới từ G một đến
-
-00:09:43.161 --> 00:09:44.893
-G tám chỉ ra ba quy luật rõ rệt.
-
-00:09:45.153 --> 00:09:45.591
-Thứ nhất,
-
-00:09:45.591 --> 00:09:47.538
-khóa cứng đồ thị tĩnh ở G sáu với lambda
-
-00:09:47.538 --> 00:09:49.486
-bằng một cho kết quả kém nhất lưới ở mức
-
-00:09:49.486 --> 00:09:51.628
-sáu phẩy bảy sáu tám bảy phần trăm. Thứ hai,
-
-00:09:51.628 --> 00:09:53.040
-cửa sổ hai tuần mười bốn ngày
-
-00:09:53.040 --> 00:09:54.306
-vượt trội cửa sổ bảy ngày.
-
-00:09:54.566 --> 00:09:54.943
-Thứ ba,
-
-00:09:54.943 --> 00:09:57.097
-thu gọn kích thước ẩn về hai mươi bốn và
-
-00:09:57.097 --> 00:09:59.412
-ba mươi hai ở cấu hình G bảy đạt Validation
-
-00:09:59.412 --> 00:10:01.459
-RMSE tốt nhất toàn bộ các mạng học sâu
-
-00:10:01.459 --> 00:10:03.505
-là sáu phẩy bốn một sáu bốn phần trăm,
-
-00:10:03.505 --> 00:10:04.959
-nhóm không tin đạt bảy phẩy
-
-00:10:04.959 --> 00:10:06.359
-sáu tám năm bảy phần trăm,
-
-00:10:06.359 --> 00:10:07.813
-nên được khóa cứng làm DSGL
-
-00:10:07.813 --> 00:10:09.267
-Best trước khi mở tập Test.
-
-00:10:10.117 --> 00:10:12.097
-Đánh giá một lần duy nhất trên bốn mươi tám cửa
-
-00:10:12.097 --> 00:10:14.162
-sổ tập Test cùng kiểm chứng mở rộng ba Fold trượt
-
-00:10:14.162 --> 00:10:16.353
-thời gian mang lại ba phát hiện khoa học trung thực.
-
-00:10:16.613 --> 00:10:17.029
-Thứ nhất,
-
-00:10:17.029 --> 00:10:18.510
-khi kiểm soát chặt dung lượng về
-
-00:10:18.510 --> 00:10:19.806
-hai mươi bốn và ba mươi hai,
-
-00:10:19.806 --> 00:10:21.426
-đồ thị thích ứng tĩnh M năm M T G N
-
-00:10:21.426 --> 00:10:23.463
-N đạt độ chính xác xu hướng cao nhất cả mười
-
-00:10:23.463 --> 00:10:25.453
-mô hình là năm mươi mốt phẩy không bốn phần
-
-00:10:25.453 --> 00:10:27.212
-trăm và dẫn đầu nhóm học sâu về sai số
-
-00:10:27.212 --> 00:10:29.156
-ở mức năm phẩy không sáu bảy ba phần trăm.
-
-00:10:29.416 --> 00:10:31.767
-DSGL Best đứng thứ nhì toàn thang về độ chính xác
-
-00:10:31.767 --> 00:10:33.925
-xu hướng với năm mươi phẩy năm lăm phần trăm,
-
-00:10:33.925 --> 00:10:35.124
-vượt toàn bộ từ M không a
-
-00:10:35.124 --> 00:10:36.419
-đến M bốn và DSGL mặc định.
-
-00:10:36.679 --> 00:10:38.059
-Tại kỳ hạn ngắn một ngày,
-
-00:10:38.059 --> 00:10:40.487
-DSGL Best đạt hai phẩy sáu ba tám phần trăm,
-
-00:10:40.487 --> 00:10:42.529
-vượt M một hai phẩy bảy bốn tám chín,
-
-00:10:42.529 --> 00:10:44.681
-M ba hai phẩy sáu sáu hai chín và M bốn
-
-00:10:44.681 --> 00:10:47.606
-hai phẩy bảy sáu tám tám phần trăm. Riêng ở Dogecoin,
-
-00:10:47.606 --> 00:10:49.813
-DSGL Best thắng M một về RMSE là ba phẩy
-
-00:10:49.813 --> 00:10:51.910
-bảy tám bảy một so với ba phẩy chín ba
-
-00:10:51.910 --> 00:10:53.952
-bốn lăm phần trăm và đạt độ chính xác
-
-00:10:53.952 --> 00:10:56.270
-hướng năm mươi chín phẩy ba hai phần trăm.
-
-00:10:56.530 --> 00:10:56.953
+00:03:25.028 --> 00:03:25.434
 Thứ hai,
 
-00:10:56.953 --> 00:10:59.070
-trên kiểm chứng ba Fold trượt thời gian,
+00:03:25.434 --> 00:03:27.568
+khử gần chín nghìn bài trùng lặp và lọc bỏ
 
-00:10:59.070 --> 00:11:00.129
-ở Fold hai giảm sâu,
+00:03:27.568 --> 00:03:29.651
+ba nghìn chín trăm lẻ hai tin lệch ngành.
 
-00:11:00.129 --> 00:11:02.669
-DSGL Best đạt sáu phẩy bảy hai ba lăm phần trăm,
+00:03:30.071 --> 00:03:32.001
+Nổi bật nhất là tám mươi tám phần
 
-00:11:02.669 --> 00:11:04.892
-đánh bại bước ngẫu nhiên M không a, M một,
+00:03:32.001 --> 00:03:33.697
+trăm tin khúc côn cầu ở AVAX,
 
-00:11:04.892 --> 00:11:05.686
-M hai và M bốn.
+00:03:33.697 --> 00:03:35.158
+ba mươi tám phần trăm tin
 
-00:11:05.946 --> 00:11:06.287
+00:03:35.158 --> 00:03:36.386
+luật và đồ họa ở ADA,
+
+00:03:36.386 --> 00:03:37.789
+và gần hai mươi tám phần
+
+00:03:37.789 --> 00:03:39.368
+trăm tin hành chính ở DOGE.
+
+00:03:39.788 --> 00:03:40.133
 Thứ ba,
 
-00:11:06.287 --> 00:11:08.961
-sang tập Test thị trường chuyển sang đi ngang sát không
+00:03:40.133 --> 00:03:41.908
+vì các luồng tin chỉ phủ đều từ cuối
 
-00:11:08.961 --> 00:11:11.295
-với biến động sụt ba mươi tám phẩy bốn phần trăm
+00:03:41.908 --> 00:03:44.077
+tháng chín năm hai nghìn không trăm hai lăm,
 
-00:11:11.295 --> 00:11:13.678
-so với tập Train. Theo đúng định lý Meese Rogoff,
+00:03:44.077 --> 00:03:45.359
+em tuyệt đối không điền số
 
-00:11:13.678 --> 00:11:15.380
-M không a đạt sai số điểm thấp nhất
+00:03:45.359 --> 00:03:46.592
+không giả cho bốn năm cũ.
 
-00:11:15.380 --> 00:11:17.033
-bốn phẩy bốn tám sáu bảy phần trăm
+00:03:47.012 --> 00:03:47.626
+Thay vào đó,
 
-00:11:17.033 --> 00:11:18.881
-nhưng Risk F một bằng không phần trăm,
+00:03:47.626 --> 00:03:48.956
+em cắt đúng vùng giao thoa
 
-00:11:18.881 --> 00:11:20.389
-trong khi DSGL Best đạt ba mươi
+00:03:48.956 --> 00:03:50.236
+ba trăm mười ba ngày UTC,
 
-00:11:20.389 --> 00:11:21.653
-hai phẩy năm tư phần trăm.
+00:03:50.236 --> 00:03:52.181
+thu được chính xác một trăm ba mươi ba
 
-00:11:21.913 --> 00:11:23.456
-Đồng thời trên pha đi ngang này,
+00:03:52.181 --> 00:03:54.177
+nghìn ba trăm sáu mươi ba bản tin sạch.
 
-00:11:23.456 --> 00:11:25.529
-biến thể cắt bỏ chú ý chỉ giữ nhúng nút đạt
+00:03:55.427 --> 00:03:56.802
+Kỷ luật cốt lõi của đề tài là
 
-00:11:25.529 --> 00:11:27.891
-Test RMSE năm phẩy bốn bảy bốn không thấp hơn bản
+00:03:56.802 --> 00:03:58.508
+chỉ thống kê và chốt ngưỡng trên hai
 
-00:11:27.891 --> 00:11:29.916
-đầy đủ năm phẩy năm một hai hai phần trăm,
+00:03:58.508 --> 00:04:00.167
+trăm mười chín ngày tập huấn luyện,
 
-00:11:29.916 --> 00:11:31.892
-dù trên tập Validation bản đầy đủ vẫn dẫn
+00:04:00.167 --> 00:04:01.210
+khóa kín tập kiểm thử.
 
-00:11:31.892 --> 00:11:33.483
-đầu ở sáu phẩy bốn một sáu bốn so
+00:04:01.630 --> 00:04:03.117
+Hình bên trái cho thấy tám
 
-00:11:33.483 --> 00:11:35.556
-với sáu phẩy năm không năm không phần trăm.
+00:04:03.117 --> 00:04:04.774
+đồng biến động trải rất rộng,
 
-00:11:36.406 --> 00:11:37.966
-Khi mở hộp đen giải phẫu trọng số
+00:04:04.774 --> 00:04:06.489
+còn hai đồng neo đô la USDT và
 
-00:11:37.966 --> 00:11:39.573
-ma trận đồ thị động trên tập Test,
+00:04:06.489 --> 00:04:08.776
+USDC co thành vạch thẳng đứng sát không.
 
-00:11:39.573 --> 00:11:41.180
-hai cơ chế kinh tế tự nổi lên hoàn
+00:04:09.196 --> 00:04:10.860
+Vì thế ở quyết định D không một,
 
-00:11:41.180 --> 00:11:42.881
-toàn từ dữ liệu mà không hề ép cứng.
+00:04:10.860 --> 00:04:12.940
+em giữ đủ mười nút trên đồ thị nhưng gắn
 
-00:11:43.141 --> 00:11:45.444
-Một là bảy trên tám đồng tiền biến động gán
+00:04:12.940 --> 00:04:15.227
+mặt nạ chỉ tính lỗi trên tám đồng biến động.
 
-00:11:45.444 --> 00:11:48.228
-đúng trọng số không phẩy không không không không cho
+00:04:15.647 --> 00:04:16.900
+Ở quyết định D không hai,
 
-00:11:48.228 --> 00:11:50.263
-cụm hai đồng ổn định giá USDT và USDC,
+00:04:16.900 --> 00:04:18.354
+em chia rủi ro thành bốn tầng
 
-00:11:50.263 --> 00:11:52.673
-riêng SOL chỉ không phẩy không không sáu lăm,
+00:04:18.354 --> 00:04:19.908
+theo các mốc giảm một phẩy năm,
 
-00:11:52.673 --> 00:11:54.762
-đồng thời dồn từ hai mươi chín phẩy sáu
+00:04:19.908 --> 00:04:21.110
+ba và năm phần trăm nhân
 
-00:11:54.762 --> 00:11:56.904
-không đến bốn mươi chín phẩy năm ba phần
+00:04:21.110 --> 00:04:22.263
+căn bậc hai của kỳ hạn,
 
-00:11:56.904 --> 00:11:59.956
-trăm chú ý cho bộ ba đầu tàu Bitcoin, Ethereum và Solana.
+00:04:22.263 --> 00:04:23.817
+tạo ra khoảng mười tám phẩy năm
 
-00:12:00.216 --> 00:12:01.472
-Hai là trên cả bốn trên bốn
+00:04:23.817 --> 00:04:25.471
+phần trăm phiên cảnh báo cân đối.
 
-00:12:01.472 --> 00:12:02.821
-đồng coin có phiên thiếu tin,
+00:04:25.891 --> 00:04:28.805
+Còn hình bên phải xác nhận nghịch lý ngày không tin:
 
-00:12:02.821 --> 00:12:04.170
-tỷ trọng chú ý ngoại sinh đều
+00:04:28.805 --> 00:04:31.608
+dù AVAX vắng tin riêng sáu mươi phần trăm số ngày,
 
-00:12:04.170 --> 00:12:05.472
-tăng mạnh khi mất tin riêng:
+00:04:31.608 --> 00:04:33.794
+gần ba mươi phần trăm phiên sau giá vẫn
 
-00:12:05.472 --> 00:12:07.705
-Dogecoin tăng mười hai phẩy ba ba điểm phần trăm
+00:04:33.794 --> 00:04:35.700
+giật mạnh từ ba phần trăm trở lên,
 
-00:12:07.705 --> 00:12:09.519
-với p bằng không phẩy không ba hai bảy,
+00:04:35.700 --> 00:04:37.886
+còn ADA tới gần ba mươi chín phần trăm.
 
-00:12:09.519 --> 00:12:11.426
-AVAX tăng mười phẩy ba lăm điểm phần trăm
+00:04:38.306 --> 00:04:40.099
+Bản đồ tương quan giải thích lý do:
 
-00:12:11.426 --> 00:12:13.333
-với p bằng không phẩy không ba không lăm,
+00:04:40.099 --> 00:04:42.098
+các đồng này gắn chặt từ không phẩy bảy
 
-00:12:13.333 --> 00:12:15.426
-ADA tăng mười hai phẩy hai lăm điểm phần trăm
+00:04:42.098 --> 00:04:44.148
+chín đến không phẩy chín ba với Bitcoin,
 
-00:12:15.426 --> 00:12:17.472
-và BNB tăng bảy phẩy sáu mốt điểm phần trăm.
+00:04:44.148 --> 00:04:46.454
+đặt nền tảng trực tiếp cho đồ thị truyền tin.
 
-00:12:17.732 --> 00:12:18.091
-Nhờ đó,
+00:04:47.704 --> 00:04:49.279
+Để biến văn bản thành điểm số,
 
-00:12:18.091 --> 00:12:20.757
-trong năm trên sáu phiên bán tháo lớn nhất tập Test,
+00:04:49.279 --> 00:04:51.747
+em chạy mô hình ngôn ngữ tài chính FinBERT trên
 
-00:12:20.757 --> 00:12:22.448
-DSGL Best đều cảnh báo đúng chiều
+00:04:51.747 --> 00:04:53.743
+GPU NVIDIA L bốn cho gần chín mươi lăm
 
-00:12:22.448 --> 00:12:23.525
-âm và nhạy hơn M một.
+00:04:53.743 --> 00:04:56.053
+nghìn câu duy nhất trong đúng một trăm giây.
 
-00:12:23.785 --> 00:12:25.985
-Tiêu biểu là ngày hai mươi ba tháng sáu khi rổ
+00:04:56.473 --> 00:04:58.236
+Biểu đồ bên trái cho thấy FinBERT
 
-00:12:25.985 --> 00:12:28.089
-tám coin giảm âm hai phẩy năm bảy phần trăm:
+00:04:58.236 --> 00:04:59.893
+nắm rất chuẩn sắc thái kinh tế:
 
-00:12:28.089 --> 00:12:30.241
-M một dự báo dương không phẩy ba tư phần trăm
+00:04:59.893 --> 00:05:02.297
+tin Sự kiện lớn âm sâu âm không phẩy hai tám,
 
-00:12:30.241 --> 00:12:32.680
-còn DSGL lật sang âm không phẩy mười một phần trăm;
+00:05:02.297 --> 00:05:04.220
+Kinh tế Mỹ âm không phẩy không chín,
 
-00:12:32.680 --> 00:12:34.498
-và ngày hai mươi hai tháng bảy khi thị
+00:05:04.220 --> 00:05:06.090
+báo chí ngành cân bằng quanh không,
 
-00:12:34.498 --> 00:12:36.506
-trường giảm âm ba phẩy mười bảy phần trăm:
+00:05:06.090 --> 00:05:08.281
+còn tin quỹ ETF dương không phẩy một tám.
 
-00:12:36.506 --> 00:12:38.324
-DSGL báo âm không phẩy năm chín so với
+00:05:08.701 --> 00:05:10.835
+Mỗi đồng tiền mỗi ngày được nén thành đúng
 
-00:12:38.324 --> 00:12:40.237
-M một dương không phẩy ba tám phần trăm.
+00:05:10.835 --> 00:05:12.665
+mười hai đặc trưng chia đều ba nhóm:
 
-00:12:40.497 --> 00:12:42.445
-Em cũng giữ trung thực ngoại lệ trễ một ngày
+00:05:12.665 --> 00:05:13.986
+bốn chỉ số giá khối lượng,
 
-00:12:42.445 --> 00:12:44.349
-tại cú sốc đột ngột ngày hai mươi sáu tháng
+00:05:13.986 --> 00:05:15.815
+bốn cảm xúc riêng kèm cờ báo có tin,
 
-00:12:44.349 --> 00:12:46.031
-bảy giảm âm ba phẩy tám hai phần trăm.
+00:05:15.815 --> 00:05:17.695
+và bốn cảm xúc vĩ mô toàn thị trường.
 
-00:12:46.881 --> 00:12:48.729
-Ma trận đối xứng hai mươi tám cặp kiểm
+00:05:18.115 --> 00:05:20.136
+Dữ liệu được cắt theo cửa sổ mười bốn ngày
 
-00:12:48.729 --> 00:12:50.868
-định H L N Diebold-Mariano đã được chuẩn hóa
+00:05:20.136 --> 00:05:22.302
+tuần tự thành hai trăm lẻ năm mẫu huấn luyện,
 
-00:12:50.868 --> 00:12:53.007
-khắt khe bằng phân phối Student t chính xác,
+00:05:22.302 --> 00:05:24.660
+bốn mươi bảy hiệu chỉnh và bốn mươi tám kiểm thử,
 
-00:12:53.007 --> 00:12:54.806
-phương sai HAC lọc đúng cặp ngày lịch
+00:05:24.660 --> 00:05:26.584
+dưới lớp bảo vệ của bảy quy tắc chống rò
 
-00:12:54.806 --> 00:12:56.556
-không bị lỗi bán xác định dương trên
+00:05:26.584 --> 00:05:28.461
+rỉ và ba mươi sáu bài kiểm thử tự động.
 
-00:12:56.556 --> 00:12:58.063
-toàn bộ hai mươi tám kiểm định,
+00:05:29.711 --> 00:05:31.298
+Trên màn hình là kiến trúc năm
 
-00:12:58.063 --> 00:13:00.543
-và áp dụng hiệu chỉnh đa kiểm định Holm Bonferroni.
+00:05:31.298 --> 00:05:33.149
+khối của mô hình DSGL trên PyTorch.
 
-00:13:00.803 --> 00:13:01.991
-Tại kỳ hạn ngắn một ngày,
+00:05:33.569 --> 00:05:35.223
+Bản tối ưu chỉ dùng tám nghìn năm
 
-00:13:01.991 --> 00:13:04.178
-DSGL Best thắng có ý nghĩa thống kê M một khớp
+00:05:35.223 --> 00:05:36.577
+trăm bảy mươi mốt tham số —
 
-00:13:04.178 --> 00:13:06.555
-dung lượng ở kiểm định từng cặp và trong họ bench,
+00:05:36.577 --> 00:05:38.531
+gọn gần gấp ba bản mặc định và ngang cỡ
 
-00:13:06.555 --> 00:13:08.695
-giảm tám phẩy sáu sáu phần trăm MSE với thống
+00:05:38.531 --> 00:05:40.486
+các mô hình đối chứng để chống học vẹt.
 
-00:13:08.695 --> 00:13:10.834
-kê DM bằng dương hai phẩy không bốn không bảy
+00:05:40.906 --> 00:05:42.444
+Mời Quý Thầy Cô nhìn theo luồng
 
-00:13:10.834 --> 00:13:12.736
-và p bằng không phẩy không bốn sáu chín;
+00:05:42.444 --> 00:05:44.081
+từ trên xuống dưới. Tại Khối một,
 
-00:13:12.736 --> 00:13:15.065
-tuy nhiên sau hiệu chỉnh toàn họ hai mươi tám cặp
+00:05:44.081 --> 00:05:46.362
+em tách riêng bốn biến giá và tám biến tin tức
 
-00:13:15.065 --> 00:13:17.014
-thì p Holm lên không phẩy bảy bảy ba mốt.
+00:05:46.362 --> 00:05:48.644
+qua hai nhánh xử lý song song rồi mới gộp lại,
 
-00:13:17.274 --> 00:13:18.096
-Cùng kỳ hạn đó,
+00:05:48.644 --> 00:05:50.430
+giúp biến động giá mạnh không lấn át
 
-00:13:18.096 --> 00:13:20.124
-DSGL Best cũng giảm chín phẩy chín ba
+00:05:50.430 --> 00:05:51.819
+tín hiệu tinh tế từ văn bản.
 
-00:13:20.124 --> 00:13:22.151
-phần trăm MSE trước M bốn DLinear với
+00:05:52.239 --> 00:05:52.889
+Sau Khối một,
 
-00:13:22.151 --> 00:13:24.069
-p bằng không phẩy không chín ba ba.
+00:05:52.889 --> 00:05:53.938
+luồng dữ liệu rẽ đôi:
 
-00:13:24.329 --> 00:13:26.644
-Trước M ba Static GCN GRU ở ngắn hạn một ngày,
+00:05:53.938 --> 00:05:55.888
+nhánh trái vào Khối hai để tự vẽ bản đồ
 
-00:13:26.644 --> 00:13:28.857
-trung hạn ba ngày và nhóm không tin ba ngày,
+00:05:55.888 --> 00:05:58.338
+liên kết mới giữa mười đồng tiền ngay trong ngày.
 
-00:13:28.857 --> 00:13:30.165
-cũng như trước M năm M T G
+00:05:58.758 --> 00:06:00.682
+Nhánh phải vào Khối ba a dùng chính bản
 
-00:13:30.165 --> 00:13:31.624
-N N ở nhóm không tin ba ngày,
+00:06:00.682 --> 00:06:02.556
+đồ đó gom thông tin từ các láng giềng,
 
-00:13:31.624 --> 00:13:33.687
-DSGL Best đều duy trì cải thiện MSE dương
+00:06:02.556 --> 00:06:03.789
+kèm một đường cộng tắt an
 
-00:13:33.687 --> 00:13:35.599
-từ không phẩy hai bảy đến bảy phẩy bốn
+00:06:03.789 --> 00:06:05.219
+toàn khi thị trường đi ngang.
 
-00:13:35.599 --> 00:13:37.460
-sáu phần trăm nhưng chưa đạt ngưỡng ý
+00:06:05.639 --> 00:06:06.054
+Tiếp đó,
 
-00:13:37.460 --> 00:13:39.322
-nghĩa p nhỏ hơn không phẩy không năm.
+00:06:06.054 --> 00:06:07.816
+Khối ba b là mạng hồi quy GRU tích
 
-00:13:39.582 --> 00:13:41.449
-Còn trên phân rã Tầng hai giảm vừa,
+00:06:07.816 --> 00:06:09.992
+lũy đà biến động xuyên suốt mười bốn ngày,
 
-00:13:41.449 --> 00:13:44.009
-DSGL Best đạt năm phẩy bốn một ba mốt phần trăm,
+00:06:09.992 --> 00:06:11.288
+trước khi Khối bốn dự báo
 
-00:13:44.009 --> 00:13:46.302
-vẫn vượt M ba năm phẩy tám bảy không sáu và
+00:06:11.288 --> 00:06:12.738
+đồng thời ba kỳ hạn một, ba,
 
-00:13:46.302 --> 00:13:48.543
-M một sáu phẩy bốn không một ba phần trăm.
+00:06:12.738 --> 00:06:14.656
+bảy ngày và đẩy sang tầng quyết định.
 
-00:13:49.393 --> 00:13:49.831
-Cuối cùng,
+00:06:15.906 --> 00:06:18.226
+Điểm sáng cốt lõi của mô hình nằm ở Khối hai:
 
-00:13:49.831 --> 00:13:51.760
-khi đưa điểm rủi ro đồ thị vào mô phỏng mười
+00:06:18.226 --> 00:06:19.515
+học đồ thị động mỗi ngày.
 
-00:13:51.760 --> 00:13:53.995
-một chiến lược ngoài mẫu có tính trôi dạt tỷ trọng,
+00:06:19.935 --> 00:06:20.669
+Tại từng phiên,
 
-00:13:53.995 --> 00:13:56.318
-hiệu chuẩn ngưỡng theo từng hạt giống trên Validation
+00:06:20.669 --> 00:06:22.530
+mô hình tính mức độ chú ý mới giữa các
 
-00:13:56.318 --> 00:13:57.984
-và trừ phí giao dịch mười điểm cơ bản.
+00:06:22.530 --> 00:06:24.341
+đồng tiền từ tin tức và giá hiện tại,
 
-00:13:58.244 --> 00:14:00.482
-Ở cùng khẩu vị Cân bằng sàn ba mươi phần trăm,
+00:06:24.341 --> 00:06:26.299
+rồi pha trộn năm mươi năm mươi với tương
 
-00:14:00.482 --> 00:14:03.354
-DSGL Balanced giữ lợi nhuận ròng dương không phẩy không năm
+00:06:26.299 --> 00:06:28.208
+quan lịch sử tập huấn luyện để vừa vững
 
-00:14:03.354 --> 00:14:05.641
-phần trăm sau không phẩy năm mốt phần trăm phí,
+00:06:28.208 --> 00:06:30.118
+nền vừa xoay trục nhanh khi có biến cố.
 
-00:14:05.641 --> 00:14:07.783
-cắt giảm mười hai phẩy hai mốt phần trăm mức
+00:06:30.538 --> 00:06:32.793
+Giữa mười đồng tiền có tới một trăm cặp cạnh nên
 
-00:14:07.783 --> 00:14:09.632
-sụt giảm vốn tối đa từ âm bảy phẩy bảy
+00:06:32.793 --> 00:06:34.861
+rất dễ nhiễu. Em chỉ giữ lại đúng ba kết nối
 
-00:14:09.632 --> 00:14:11.676
-không xuống âm sáu phẩy bảy sáu phần trăm,
+00:06:34.861 --> 00:06:36.976
+mạnh nhất mỗi hàng rồi chuẩn hóa tổng về một,
 
-00:14:11.676 --> 00:14:12.990
-ngang bằng M một và sâu hơn
+00:06:36.976 --> 00:06:38.668
+loại bỏ bảy mươi phần trăm cạnh yếu.
 
-00:14:12.990 --> 00:14:14.256
-M ba âm bảy phẩy mười bảy,
+00:06:39.088 --> 00:06:40.467
+Tại đây em chứng minh được một
 
-00:14:14.256 --> 00:14:15.716
-nhưng thấp hơn M năm M T G N N
+00:06:40.467 --> 00:06:41.800
+bất biến toán học quan trọng:
 
-00:14:15.716 --> 00:14:17.711
-lãi một phẩy năm hai phần trăm và M không
+00:06:41.800 --> 00:06:42.903
+số láng giềng k bắt buộc
 
-00:14:17.711 --> 00:14:19.853
-c Ridge VAR lãi không phẩy tám ba phần trăm.
+00:06:42.903 --> 00:06:44.144
+phải lớn hơn hoặc bằng hai.
 
-00:14:20.113 --> 00:14:22.179
-Ở khẩu vị Thận trọng sàn mười lăm phần trăm,
+00:06:44.564 --> 00:06:45.653
+Vì nếu đặt k bằng một,
 
-00:14:22.179 --> 00:14:24.574
-DSGL Conservative cắt giảm tới ba mươi phẩy năm hai
+00:06:45.653 --> 00:06:48.176
+phép chia chuẩn hóa luôn rút gọn thành hằng số một,
 
-00:14:24.574 --> 00:14:26.546
-phần trăm mức sụt giảm tối đa xuống còn âm
+00:06:48.176 --> 00:06:50.205
+làm đạo hàm theo ma trận chú ý triệt tiêu
 
-00:14:26.546 --> 00:14:28.143
-năm phẩy ba lăm phần trăm và hạ độ
+00:06:50.205 --> 00:06:52.333
+về không hoàn toàn và mô hình sẽ ngừng học.
 
-00:14:28.143 --> 00:14:29.880
-biến động năm từ ba mươi sáu phẩy bảy
+00:06:52.753 --> 00:06:54.345
+Nhìn hai bản đồ nhiệt bên phải:
 
-00:14:29.880 --> 00:14:31.853
-lăm xuống mười chín phẩy ba sáu phần trăm,
+00:06:54.345 --> 00:06:55.783
+ma trận tĩnh mờ đều một màu,
 
-00:14:31.853 --> 00:14:34.060
-đổi lại lợi nhuận ròng âm một phẩy sáu sáu phần
+00:06:55.783 --> 00:06:57.632
+còn ma trận động Top ba sắc nét hẳn,
 
-00:14:34.060 --> 00:14:36.267
-trăm do giữ bình quân năm mươi tám phẩy mười ba
+00:06:57.632 --> 00:06:59.429
+gom đúng vào các đồng đầu tàu và tự
 
-00:14:36.267 --> 00:14:38.708
-phần trăm stablecoin khi thị trường hồi nhẹ cuối kỳ.
+00:06:59.429 --> 00:07:01.073
+tách rời cụm hai đồng neo đô la.
 
-00:14:38.968 --> 00:14:41.227
-Đối chứng trung thực với chiến lược giữ tiền mặt
+00:07:02.323 --> 00:07:04.233
+Slide mười một trình bày hàm huấn luyện
 
-00:14:41.227 --> 00:14:43.344
-tĩnh mười phần trăm lãi hai phẩy sáu lăm phần
+00:07:04.233 --> 00:07:05.800
+và cơ chế ra quyết định thực tế.
 
-00:14:43.344 --> 00:14:45.367
-trăm và ba mươi phần trăm lãi hai phẩy mười
+00:07:06.220 --> 00:07:06.684
+Bên trái,
 
-00:14:45.367 --> 00:14:47.531
-bảy phần trăm chỉ tốn không phẩy không hai đến
+00:07:06.684 --> 00:07:08.540
+mọi mạng học sâu tối ưu cùng hàm mất
 
-00:14:47.531 --> 00:14:49.507
-không phẩy không ba phần trăm phí cho thấy
+00:07:08.540 --> 00:07:10.447
+mát kết hợp bảy mươi phần trăm sai số
 
-00:14:49.507 --> 00:14:51.342
-trên giai đoạn đi ngang ít sập kéo dài,
+00:07:10.447 --> 00:07:12.716
+bình phương với ba mươi phần trăm hàm Huber,
 
-00:14:51.342 --> 00:14:53.412
-tiền mặt tĩnh đạt Sortino và Calmar cao hơn,
+00:07:12.716 --> 00:07:14.468
+giúp các cú sập ngoại lai trên bốn
 
-00:14:53.412 --> 00:14:55.200
-qua đó định vị đúng vai trò của tầng D
+00:07:14.468 --> 00:07:16.427
+mươi phần trăm không kéo lệch mô hình.
 
-00:14:55.200 --> 00:14:56.941
-không bốn là bộ giảm xóc đuôi rủi ro.
+00:07:16.847 --> 00:07:17.358
+Đồng thời,
 
-00:14:57.791 --> 00:14:58.320
-Tổng kết lại,
+00:07:17.358 --> 00:07:19.298
+mặt nạ kép khóa chặt biên thời gian và
 
-00:14:58.320 --> 00:15:00.519
-khóa luận kiểm định minh bạch bốn giả thuyết khoa học.
+00:07:19.298 --> 00:07:21.237
+loại hai đồng ổn định giá khỏi sai số.
 
-00:15:00.779 --> 00:15:01.912
-Giả thuyết H một đạt sơ
+00:07:21.657 --> 00:07:23.456
+Bên phải là tầng trú ẩn D không bốn:
 
-00:15:01.912 --> 00:15:02.947
-bộ ở kỳ hạn một ngày:
+00:07:23.456 --> 00:07:24.555
+em chuẩn hóa dự báo ba
 
-00:15:02.947 --> 00:15:05.313
-DSGL Best thắng M một giảm tám phẩy sáu sáu phần
+00:07:24.555 --> 00:07:25.854
+kỳ hạn về cùng thang ngày,
 
-00:15:05.313 --> 00:15:07.777
-trăm MSE với p bằng không phẩy không bốn sáu chín,
+00:07:25.854 --> 00:07:27.603
+cộng thêm ba mươi lăm phần trăm rủi
 
-00:15:07.777 --> 00:15:09.255
-dù p Holm toàn họ hai mươi tám
+00:07:27.603 --> 00:07:29.202
+ro lây nhiễm qua các cạnh đồ thị
 
-00:15:09.255 --> 00:15:10.881
-cặp là không phẩy bảy bảy ba mốt,
+00:07:29.202 --> 00:07:30.801
+động để ra điểm rủi ro tổng hợp.
 
-00:15:10.881 --> 00:15:12.803
-và đạt độ chính xác hướng năm mươi phẩy
+00:07:31.221 --> 00:07:34.242
+Khi điểm rủi ro vượt ngưỡng hiệu chuẩn trên Validation,
 
-00:15:12.803 --> 00:15:14.578
-năm lăm phần trăm đứng nhì sau M năm
+00:07:34.242 --> 00:07:36.548
+hệ thống tự rút vốn sang két an toàn USDT,
 
-00:15:14.578 --> 00:15:16.450
-năm mươi mốt phẩy không bốn phần trăm.
+00:07:36.548 --> 00:07:39.569
+USDC theo ba khẩu vị Thận trọng, Cân bằng, Tăng trưởng,
 
-00:15:16.710 --> 00:15:19.102
-Giả thuyết H hai đạt cơ chế nhưng chưa đạt ngưỡng
+00:07:39.569 --> 00:07:41.766
+có tính đủ trôi tỷ trọng và trừ phí giao
 
-00:15:19.102 --> 00:15:21.444
-ý nghĩa thống kê p nhỏ hơn không phẩy không năm:
+00:07:41.766 --> 00:07:44.402
+dịch thực tế không phẩy một phần trăm mỗi chiều.
 
-00:15:21.444 --> 00:15:23.592
-cả bốn trên bốn đồng coin thiếu tin đều tăng
+00:07:45.652 --> 00:07:47.028
+Sang Phần bốn về thực nghiệm:
 
-00:15:23.592 --> 00:15:25.349
-chú ý ngoại sinh từ bảy phẩy sáu mốt
+00:07:47.028 --> 00:07:49.590
+toàn bộ mạng sâu được huấn luyện thật bằng PyTorch qua
 
-00:15:25.349 --> 00:15:27.252
-đến mười hai phẩy ba ba điểm phần trăm,
+00:07:49.590 --> 00:07:51.868
+ba hạt giống độc lập để kiểm chứng tính ổn định.
 
-00:15:27.252 --> 00:15:28.716
-có ý nghĩa ở AVAX và Dogecoin,
+00:07:52.288 --> 00:07:54.182
+Trên bốn mươi bảy cửa sổ Validation,
 
-00:15:28.716 --> 00:15:30.376
-và cải thiện MSE dương trước M ba.
+00:07:54.182 --> 00:07:56.023
+em đối sánh toàn thang mô hình đồng
 
-00:15:30.636 --> 00:15:32.728
-Giả thuyết H ba đạt có điều kiện chế độ:
+00:07:56.023 --> 00:07:57.602
+cỡ tham số và khảo sát tám cấu
 
-00:15:32.728 --> 00:15:34.715
-DSGL Best dẫn đầu toàn bộ học sâu trên
+00:07:57.602 --> 00:07:58.864
+hình từ G một đến G tám.
 
-00:15:34.715 --> 00:15:36.859
-tập Validation ở mức sáu phẩy bốn một sáu
+00:07:59.284 --> 00:08:00.773
+Ba quy luật hiện lên rất rõ:
 
-00:15:36.859 --> 00:15:39.108
-bốn phần trăm và đánh bại M không a, M một,
+00:08:00.773 --> 00:08:02.741
+khóa cứng đồ thị tĩnh ở G sáu cho kết
 
-00:15:39.108 --> 00:15:39.422
-M hai,
+00:08:02.741 --> 00:08:05.134
+quả kém nhất lưới sáu phẩy bảy bảy phần trăm;
 
-00:15:39.422 --> 00:15:41.148
-M bốn tại Fold hai giảm sâu ở mức
+00:08:05.134 --> 00:08:07.048
+cửa sổ mười bốn ngày thắng bảy ngày.
 
-00:15:41.148 --> 00:15:42.926
-sáu phẩy bảy hai ba lăm phần trăm,
+00:08:07.468 --> 00:08:09.634
+Và thu gọn kích thước ẩn ở cấu hình G
 
-00:15:42.926 --> 00:15:44.861
-nhưng kém M năm và các chuẩn thống kê
+00:08:09.634 --> 00:08:12.444
+bảy đạt sai số Validation thấp nhất toàn bộ mạng
 
-00:15:44.861 --> 00:15:46.639
-ở bảy ngày trên tập Test đi ngang.
+00:08:12.444 --> 00:08:14.668
+học sâu là sáu phẩy bốn hai phần trăm,
 
-00:15:46.899 --> 00:15:48.682
-Giả thuyết H bốn đạt phòng thủ khi cắt
+00:08:14.668 --> 00:08:16.541
+nên được khóa cứng làm DSGL Best
 
-00:15:48.682 --> 00:15:50.371
-giảm từ mười hai phẩy hai mốt đến ba
+00:08:16.541 --> 00:08:18.063
+trước khi mở tập kiểm thử.
 
-00:15:50.371 --> 00:15:52.295
-mươi phẩy năm hai phần trăm Max Drawdown,
+00:08:19.313 --> 00:08:21.387
+Đánh giá một lần duy nhất trên bốn mươi tám cửa
 
-00:15:52.295 --> 00:15:54.453
-nhưng lãi ròng và Sharpe thấp hơn M năm và giữ
+00:08:21.387 --> 00:08:23.505
+sổ kiểm thử cùng kiểm chứng mở rộng ba giai đoạn
 
-00:15:54.453 --> 00:15:56.470
-tiền mặt tĩnh do chi phí quay vòng từ không
+00:08:23.505 --> 00:08:25.711
+trượt thời gian cho thấy bức tranh rất trung thực.
 
-00:15:56.470 --> 00:15:58.628
-phẩy năm mốt đến không phẩy năm bảy phần trăm.
+00:08:26.131 --> 00:08:27.114
+Trên tập kiểm thử này,
 
-00:15:58.888 --> 00:16:01.421
-Khóa luận nhìn nhận thẳng thắn bốn hạn chế thực nghiệm:
+00:08:27.114 --> 00:08:29.480
+thị trường chuyển từ giảm sâu sang đi ngang quanh mốc
 
-00:16:01.421 --> 00:16:03.079
-vùng giao thoa ba trăm mười ba ngày,
+00:08:29.480 --> 00:08:31.713
+không với biến động sụt tới ba mươi tám phần trăm.
 
-00:16:03.079 --> 00:16:05.013
-độ trễ nến ngày hai mươi bốn giờ UTC trước
+00:08:32.133 --> 00:08:33.388
+Theo quy luật tài chính,
 
-00:16:05.013 --> 00:16:07.177
-cú trượt nội phiên ngày hai mươi sáu tháng bảy,
+00:08:33.388 --> 00:08:35.585
+mô hình đoán không đổi M không a có sai số
 
-00:16:07.177 --> 00:16:08.605
-độ nhạy từ vựng tiền mã hóa của
+00:08:35.585 --> 00:08:38.358
+điểm thấp nhất bốn phẩy bốn chín phần trăm nhưng hoàn
 
-00:16:08.605 --> 00:16:10.493
-FinBERT zero-shot và quy mô mười tài sản.
+00:08:38.358 --> 00:08:40.502
+toàn mù rủi ro với Risk F một bằng không,
 
-00:16:10.753 --> 00:16:11.046
-Từ đó,
+00:08:40.502 --> 00:08:43.118
+trong khi DSGL đạt ba mươi hai phẩy năm phần trăm.
 
-00:16:11.046 --> 00:16:12.563
-em đề xuất ba hướng phát triển:
+00:08:43.538 --> 00:08:44.742
+Ở khối học sâu đồng cỡ,
 
-00:16:12.563 --> 00:16:14.471
-chuẩn hóa thích nghi chế độ động RevIN,
+00:08:44.742 --> 00:08:46.416
+đồ thị thích ứng M năm M T G N N
 
-00:16:14.471 --> 00:16:16.183
-nâng độ phân giải lên khung bốn giờ
+00:08:46.416 --> 00:08:48.824
+dẫn đầu về sai số tổng năm phẩy không bảy phần
 
-00:16:16.183 --> 00:16:18.188
-kết hợp dữ liệu on-chain và funding rate,
+00:08:48.824 --> 00:08:51.440
+trăm và độ chính xác hướng năm mươi mốt phần trăm.
 
-00:16:18.188 --> 00:16:20.341
-cùng tinh chỉnh nhẹ LoRA cho Crypto FinBERT.
+00:08:51.860 --> 00:08:54.678
+DSGL Best đứng thứ hai toàn thang mười mô hình về
 
-00:16:21.191 --> 00:16:22.417
-Trên đây là toàn bộ nội dung báo
+00:08:54.678 --> 00:08:57.667
+đoán đúng hướng với năm mươi phẩy năm lăm phần trăm,
 
-00:16:22.417 --> 00:16:23.644
-cáo khóa luận tốt nghiệp của em.
+00:08:57.667 --> 00:08:58.300
+vượt M một,
 
-00:16:23.904 --> 00:16:25.510
+00:08:58.300 --> 00:08:59.910
+M ba và M bốn ở ngắn hạn một
+
+00:08:59.910 --> 00:09:01.865
+ngày là hai phẩy sáu tư phần trăm,
+
+00:09:01.865 --> 00:09:04.049
+nổi bật nhất ở Dogecoin với tỷ lệ đúng
+
+00:09:04.049 --> 00:09:06.234
+hướng năm mươi chín phẩy ba phần trăm.
+
+00:09:06.654 --> 00:09:08.738
+Đặc biệt trên kiểm chứng ba giai đoạn,
+
+00:09:08.738 --> 00:09:10.547
+tại Fold hai thị trường giảm sâu,
+
+00:09:10.547 --> 00:09:12.796
+DSGL Best đạt sáu phẩy bảy hai phần trăm,
+
+00:09:12.796 --> 00:09:15.208
+vượt cả bước ngẫu nhiên M không a lẫn M một,
+
+00:09:15.208 --> 00:09:16.031
+M hai và M bốn.
+
+00:09:16.451 --> 00:09:17.863
+Còn ở pha đi ngang cuối kỳ,
+
+00:09:17.863 --> 00:09:19.381
+biến thể cắt bỏ chú ý cho sai
+
+00:09:19.381 --> 00:09:21.108
+số năm phẩy bốn bảy nhỉnh hơn bản
+
+00:09:21.108 --> 00:09:22.887
+đầy đủ năm phẩy năm một phần trăm.
+
+00:09:24.137 --> 00:09:26.190
+Slide mười bốn mở hộp đen đồ thị động
+
+00:09:26.190 --> 00:09:27.855
+và cho thấy hai cơ chế kinh tế
+
+00:09:27.855 --> 00:09:29.630
+tự nổi lên hoàn toàn từ dữ liệu.
+
+00:09:30.050 --> 00:09:30.617
+Thứ nhất,
+
+00:09:30.617 --> 00:09:33.449
+bảy trên tám đồng biến động tự gán đúng trọng
+
+00:09:33.449 --> 00:09:36.093
+số bằng không cho hai đồng neo đô la USDT,
+
+00:09:36.093 --> 00:09:38.610
+USDC và dồn từ ba mươi đến năm mươi phần
+
+00:09:38.610 --> 00:09:42.198
+trăm chú ý cho bộ ba dẫn dắt Bitcoin, Ethereum và Solana.
+
+00:09:42.618 --> 00:09:43.039
+Thứ hai,
+
+00:09:43.039 --> 00:09:45.405
+trên cả bốn trên bốn đồng có phiên thiếu tin,
+
+00:09:45.405 --> 00:09:46.878
+mức lắng nghe láng giềng đều
+
+00:09:46.878 --> 00:09:48.298
+tăng vọt khi mất tin riêng.
+
+00:09:48.718 --> 00:09:49.115
+Cụ thể,
+
+00:09:49.115 --> 00:09:51.667
+Dogecoin tăng mười hai phẩy ba điểm phần trăm
+
+00:09:51.667 --> 00:09:53.595
+với p bằng không phẩy không ba ba,
+
+00:09:53.595 --> 00:09:55.410
+AVAX tăng mười phẩy bốn điểm với
+
+00:09:55.410 --> 00:09:57.168
+p bằng không phẩy không ba một,
+
+00:09:57.168 --> 00:09:58.926
+còn ADA và BNB tăng từ bảy phẩy
+
+00:09:58.926 --> 00:10:00.628
+sáu đến mười hai phẩy ba điểm.
+
+00:10:01.048 --> 00:10:03.177
+Nhờ tự động lắng nghe thị trường như vậy,
+
+00:10:03.177 --> 00:10:04.994
+DSGL cảnh báo đúng chiều giảm ở năm
+
+00:10:04.994 --> 00:10:06.708
+trên sáu phiên bán tháo lớn nhất.
+
+00:10:07.128 --> 00:10:08.938
+Ví dụ ngày hai mươi ba tháng sáu thị
+
+00:10:08.938 --> 00:10:10.899
+trường giảm hai phẩy năm bảy phần trăm,
+
+00:10:10.899 --> 00:10:13.111
+mô hình giá thuần M một báo tăng dương không
+
+00:10:13.111 --> 00:10:15.122
+phẩy ba tư còn DSGL lật sang cảnh báo âm
+
+00:10:15.122 --> 00:10:17.233
+không phẩy mười một phần trăm. Em cũng giữ
+
+00:10:17.233 --> 00:10:19.094
+trung thực ngoại lệ trễ một ngày ở cú
+
+00:10:19.094 --> 00:10:21.105
+sốc bất ngờ ngày hai mươi sáu tháng bảy.
+
+00:10:22.355 --> 00:10:23.774
+Để kiểm tra kết quả là cải
+
+00:10:23.774 --> 00:10:25.412
+thiện thật hay chỉ ngẫu nhiên,
+
+00:10:25.412 --> 00:10:27.814
+em chạy ma trận hai mươi tám cặp kiểm định H
+
+00:10:27.814 --> 00:10:30.817
+L N Diebold-Mariano bằng phân phối Student t chính xác,
+
+00:10:30.817 --> 00:10:32.127
+bảo đảm toàn bộ hai mươi
+
+00:10:32.127 --> 00:10:33.546
+tám phương sai đều hợp lệ.
+
+00:10:33.966 --> 00:10:35.227
+Tại ngắn hạn một ngày,
+
+00:10:35.227 --> 00:10:37.577
+DSGL Best giảm tám phẩy sáu sáu phần trăm
+
+00:10:37.577 --> 00:10:39.412
+sai số bình phương so với M một,
+
+00:10:39.412 --> 00:10:42.163
+đạt ý nghĩa thống kê với p bằng không phẩy không
+
+00:10:42.163 --> 00:10:44.456
+bốn bảy ở kiểm định cặp và họ đối chứng.
+
+00:10:44.876 --> 00:10:45.361
+Tuy nhiên,
+
+00:10:45.361 --> 00:10:47.691
+khi siết hiệu chỉnh đa kiểm định Holm-Bonferroni
+
+00:10:47.691 --> 00:10:49.099
+cho cả hai mươi tám cặp thì p
+
+00:10:49.099 --> 00:10:50.895
+hiệu chỉnh lên không phẩy bảy bảy ba.
+
+00:10:51.315 --> 00:10:53.137
+Trước đồ thị tĩnh M ba ở một ngày,
+
+00:10:53.137 --> 00:10:54.530
+ba ngày và nhóm thiếu tin,
+
+00:10:54.530 --> 00:10:56.405
+DSGL đều duy trì cải thiện dương từ
+
+00:10:56.405 --> 00:10:58.173
+hai phẩy ba đến bảy phẩy năm phần
+
+00:10:58.173 --> 00:11:00.423
+trăm nhưng chưa dưới ngưỡng năm phần trăm.
+
+00:11:00.843 --> 00:11:02.642
+Còn ở tầng giảm vừa Tầng hai,
+
+00:11:02.642 --> 00:11:04.876
+DSGL đạt năm phẩy bốn một phần trăm,
+
+00:11:04.876 --> 00:11:06.675
+vẫn tốt hơn cả M ba và M một.
+
+00:11:07.925 --> 00:11:08.720
+Ở bước ứng dụng,
+
+00:11:08.720 --> 00:11:10.508
+em mô phỏng mười một chiến lược phân
+
+00:11:10.508 --> 00:11:12.098
+bổ vốn ngoài mẫu có trừ phí thực
+
+00:11:12.098 --> 00:11:13.986
+tế không phẩy một phần trăm mỗi chiều,
+
+00:11:13.986 --> 00:11:16.172
+tập trung vào khả năng cắt giảm mức sụt giảm
+
+00:11:16.172 --> 00:11:18.506
+vốn sâu nhất từ đỉnh xuống đáy là Max Drawdown.
+
+00:11:18.926 --> 00:11:20.044
+Với khẩu vị Cân bằng,
+
+00:11:20.044 --> 00:11:22.440
+DSGL giữ lợi nhuận ròng dương cộng không phẩy
+
+00:11:22.440 --> 00:11:24.570
+không năm phần trăm sau phí và giảm mười
+
+00:11:24.570 --> 00:11:26.647
+hai phẩy hai phần trăm mức sụt giảm vốn
+
+00:11:26.647 --> 00:11:28.404
+sâu nhất so với nắm giữ thụ động.
+
+00:11:28.824 --> 00:11:30.021
+Với khẩu vị Thận trọng,
+
+00:11:30.021 --> 00:11:32.467
+DSGL cắt tới ba mươi phẩy năm phần trăm mức sụt
+
+00:11:32.467 --> 00:11:34.705
+giảm sâu nhất xuống âm năm phẩy ba lăm phần
+
+00:11:34.705 --> 00:11:36.736
+trăm và hạ gần một nửa độ rung lắc năm,
+
+00:11:36.736 --> 00:11:38.661
+đổi lại ròng âm một phẩy sáu sáu phần
+
+00:11:38.661 --> 00:11:40.691
+trăm vì giữ năm mươi tám phần trăm tiền
+
+00:11:40.691 --> 00:11:42.722
+ổn định khi thị trường hồi nhẹ cuối kỳ.
+
+00:11:43.142 --> 00:11:44.611
+So thẳng với M năm M T G N
+
+00:11:44.611 --> 00:11:46.590
+N lãi một phẩy năm hai phần trăm và
+
+00:11:46.590 --> 00:11:48.455
+giữ tiền mặt tĩnh vốn rất ít phí,
+
+00:11:48.455 --> 00:11:50.433
+trên pha đi ngang giữ tiền mặt tĩnh
+
+00:11:50.433 --> 00:11:52.073
+có tỷ suất sinh lời cao hơn —
+
+00:11:52.073 --> 00:11:54.164
+từ đó định vị trung thực tầng D không
+
+00:11:54.164 --> 00:11:55.916
+bốn là bộ giảm xóc đuôi rủi ro.
+
+00:11:57.166 --> 00:11:58.041
+Tổng kết khóa luận,
+
+00:11:58.041 --> 00:11:59.331
+em chốt phán quyết minh bạch
+
+00:11:59.331 --> 00:12:00.621
+cho bốn giả thuyết khoa học.
+
+00:12:01.041 --> 00:12:03.069
+H một đạt sơ bộ ở ngắn hạn một ngày khi
+
+00:12:03.069 --> 00:12:05.356
+giảm tám phẩy sáu sáu phần trăm sai số trước
+
+00:12:05.356 --> 00:12:07.384
+M một và xếp nhì về độ chính xác hướng.
+
+00:12:07.804 --> 00:12:09.226
+H hai đạt cơ chế tự bù thiếu
+
+00:12:09.226 --> 00:12:10.698
+tin ở cả bốn đồng coin và bắt
+
+00:12:10.698 --> 00:12:12.374
+đúng năm trên sáu phiên bán tháo,
+
+00:12:12.374 --> 00:12:14.760
+nhưng chưa thắng ngưỡng năm phần trăm toàn cục.
+
+00:12:15.180 --> 00:12:17.201
+H ba mạnh ở pha biến động và giảm sâu
+
+00:12:17.201 --> 00:12:19.168
+Fold hai nhưng nhạy đổi chế độ ở bảy
+
+00:12:19.168 --> 00:12:21.244
+ngày đi ngang. H bốn đạt vai trò phòng
+
+00:12:21.244 --> 00:12:23.156
+thủ khi giảm từ mười hai đến hơn ba
+
+00:12:23.156 --> 00:12:25.396
+mươi phần trăm mức sụt giảm vốn sâu nhất,
+
+00:12:25.396 --> 00:12:27.253
+song chịu ảnh hưởng phí quay vòng.
+
+00:12:27.673 --> 00:12:29.558
+Thẳng thắn trước bốn hạn chế là chuỗi
+
+00:12:29.558 --> 00:12:31.086
+ba trăm mười ba ngày còn ngắn,
+
+00:12:31.086 --> 00:12:32.512
+độ trễ nến hai mươi bốn giờ,
+
+00:12:32.512 --> 00:12:35.161
+FinBERT chưa học từ lóng crypto và quy mô mười coin.
+
+00:12:35.581 --> 00:12:37.075
+Em đề xuất ba hướng nâng cấp:
+
+00:12:37.075 --> 00:12:39.239
+chuẩn hóa thích nghi RevIN cho kỳ hạn dài,
+
+00:12:39.239 --> 00:12:41.506
+nâng lên khung bốn giờ kèm dữ liệu on-chain,
+
+00:12:41.506 --> 00:12:43.824
+và tinh chỉnh nhẹ FinBERT bằng kỹ thuật LoRA.
+
+00:12:45.074 --> 00:12:46.484
+Trên đây là toàn bộ nội dung tóm
+
+00:12:46.484 --> 00:12:47.893
+tắt khóa luận tốt nghiệp của em.
+
+00:12:48.313 --> 00:12:50.077
 Em xin trân trọng cảm ơn Tiến sĩ
 
-00:16:25.510 --> 00:16:27.168
+00:12:50.077 --> 00:12:51.896
 Hồ Quốc Dũng và Quý Thầy Cô trong
 
-00:16:27.168 --> 00:16:28.574
+00:12:51.896 --> 00:12:53.439
 Hội đồng đã chú ý lắng nghe.
 
-00:16:28.834 --> 00:16:30.721
-Em rất mong nhận được các ý kiến nhận xét
+00:12:53.859 --> 00:12:55.691
+Em rất mong nhận được ý kiến nhận xét và
 
-00:16:30.721 --> 00:16:32.470
-và câu hỏi phản biện từ Quý Thầy Cô ạ!
+00:12:55.691 --> 00:12:57.294
+câu hỏi phản biện từ Quý Thầy Cô ạ!
